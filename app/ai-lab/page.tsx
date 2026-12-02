@@ -39,6 +39,7 @@ const groups = [
     { id: "antislop-title", title: "Anti-Slop", description: "Tinjau kejelasan desain, tulisan, dan kode hasil AI.", href: "/ai-lab/anti-slop", status: "Panduan evaluasi manual" },
   ]},
   { id: "keamanan", title: "Keamanan & analisis aplikasi", description: "Pelajari risiko dan periksa bukti teknis.", items: [
+    { id: "anthropic-cybersecurity-skills", title: "Anthropic Cybersecurity Skills", description: "Jelajahi lebih dari 800 panduan komunitas untuk agen AI. Gunakan contoh deteksi penipuan email dan respons insiden dalam kelas Hukum Kejahatan Mayantara.", href: "https://github.com/mukul975/Anthropic-Cybersecurity-Skills", status: "Repositori GitHub · proyek komunitas independen" },
     { id: "cve-intelligence-title", title: "CVE Intelligence AI", description: "Pahami kerentanan, konteks aset, dan prioritas perbaikan.", href: "/ai-lab/cve-intelligence", status: "Panduan & latihan" },
     { id: "rea", title: "REA", description: "Telusuri perilaku aplikasi dan bedakan observasi dari dugaan.", href: "/ai-lab/rea", status: "Panduan analisis" },
   ]},
