@@ -2,6 +2,7 @@ import { BookOpen, Download } from "lucide-react";
 import styles from "./classroom.module.css";
 
 const presentation = "/materials/adaptasi-praktik-baik-sekolah-dr-hos-arie-sibarani.pdf";
+const article = "/materials/artikel-akademik-adaptasi-praktik-baik-sekolah-dr-hos-arie-sibarani.pdf";
 const chapters = [
   ["00:00", 0, "Pembukaan"],
   ["01:18", 78, "Mengapa copy-paste program berisiko?"],
@@ -24,7 +25,7 @@ export default function ScalingLesson() {
         <a href="https://youtu.be/gtZh_5KzrwI" target="_blank" rel="noopener noreferrer">Buka di YouTube</a>
       </div>
       <p className={styles.intro}>Program yang berhasil di satu sekolah perlu diuji kembali ketika konteksnya berubah. Pelajari cara menjaga fungsi inti, menilai kesiapan sekolah penerima, dan menggunakan siklus PDSA sebelum memutuskan perluasan.</p>
-      <p className={styles.author}>Dr. Hos Arie Sibarani · Video 13:08 · Subtitle bahasa Indonesia · PDF 15 halaman</p>
+      <p className={styles.author}>Dr. Hos Arie Sibarani · Video 13:08 · Subtitle bahasa Indonesia · Presentasi 15 halaman · Artikel akademik 9 halaman</p>
       <div className={styles.videoGrid}>
         <div className={styles.video}>
           <iframe src="https://www.youtube-nocookie.com/embed/gtZh_5KzrwI?rel=0&hl=id" title="Cara Tepat Mengadaptasi Program Unggulan Sekolah — Dr. Hos Arie Sibarani" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
@@ -49,6 +50,22 @@ export default function ScalingLesson() {
         <iframe src={`${presentation}#view=FitH`} title="Presentasi Adaptasi dan Perluasan Praktik Baik Sekolah — 15 halaman" loading="lazy" />
         <p className={styles.small}>Jika pratinjau tidak tampil, gunakan tautan Buka PDF atau Unduh presentasi PDF.</p>
       </details>
+      <div id="artikel-adaptasi-praktik-baik" className={styles.rubric}>
+        <p className={styles.eyebrow}>BACAAN AKADEMIK PENDAMPING</p>
+        <h3>Adaptasi dan Perluasan Praktik Baik Sekolah</h3>
+        <p>Kerangka Keputusan Berbasis Bukti dan Siklus PDSA</p>
+        <p className={styles.small}>Dr. Hos Arie Sibarani · Artikel konseptual · PDF 9 halaman</p>
+        <p>Perdalam pemahaman tentang fungsi inti praktik, kesiapan sekolah, pengujian melalui PDSA, serta keputusan perluasan. Dilengkapi dua tabel analisis, catatan kaki, dan daftar pustaka.</p>
+        <div className={styles.actions}>
+          <a className={styles.primary} href={article} download="Artikel_Akademik_Adaptasi_Praktik_Baik_Sekolah_Dr_Hos_Arie_Sibarani.pdf"><Download size={18} aria-hidden="true" /> Unduh artikel akademik PDF</a>
+          <a className={styles.secondary} href={article} target="_blank" rel="noopener noreferrer">Buka artikel di tab baru</a>
+        </div>
+        <details className={styles.pdf}>
+          <summary>Baca artikel akademik di halaman ini</summary>
+          <iframe src={`${article}#view=FitH`} title="Artikel akademik Adaptasi dan Perluasan Praktik Baik Sekolah — Dr. Hos Arie Sibarani — 9 halaman" loading="lazy" />
+          <p className={styles.small}>Jika pratinjau tidak tampil, gunakan tombol Buka artikel di tab baru atau Unduh artikel akademik PDF.</p>
+        </details>
+      </div>
       <details className={styles.rubric}>
         <summary>Penanda bab video</summary>
         <p className={styles.small}>Setiap tautan membuka bagian terkait di YouTube.</p>
