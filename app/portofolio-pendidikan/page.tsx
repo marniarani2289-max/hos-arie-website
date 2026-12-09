@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import styles from "./portfolio.module.css";
 import QualityAssuranceLesson from "@/app/components/education/QualityAssuranceLesson";
+import KanStudyLink from "@/app/components/education/KanStudyLink";
 
 const title = "Portofolio Pendidikan dan Penjaminan Mutu";
 const description = "Riwayat pendidikan, pengalaman asesor BAN-S/M, pengembangan SIMAKS, pengajaran, dan publikasi Dr. Hos Arie Rhamadhan Sibarani.";
@@ -93,6 +94,7 @@ export default function EducationPortfolio() {
     </div></section>
 
     <div className={styles.container}>
+      <KanStudyLink />
       <QualityAssuranceLesson />
       <div className={styles.callout}>
         <h3 className={styles.heading3}>Portofolio karya pembelajaran digital</h3>

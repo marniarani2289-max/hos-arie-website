@@ -1,4 +1,5 @@
 import QualityAssuranceLesson from "@/app/components/education/QualityAssuranceLesson";
+import KanStudyLink from "@/app/components/education/KanStudyLink";
 import type { Metadata } from "next";
 import {
   ArrowRight,
@@ -228,6 +229,7 @@ export default function SimakPage() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-6 md:px-8">
         <QualityAssuranceLesson />
+        <KanStudyLink />
       </div>
 
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-6 md:px-8 lg:py-24">

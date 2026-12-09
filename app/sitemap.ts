@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/dkpp", 0.85, "monthly"],
     ["/karier", 0.85, "monthly"],
     ["/portofolio-pendidikan", 0.85, "monthly"],
+    ["/belajar/kan-pf-kepri", 0.8, "monthly"],
     ["/pelatihan-ai", 0.9, "monthly"],
     ["/lexnusa/cohort", 0.85, "monthly"],
     ["/start", 0.9, "monthly"],

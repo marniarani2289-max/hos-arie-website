@@ -1,0 +1,1233 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Persiapan Seleksi\nKAN PF Provinsi Kepri",
+      "subtitle": "SPMI, SPME dan pengembangan kompetensi guru serta kepala sekolah",
+      "tag": "PROGRAM BELAJAR MANDIRI 14 HARI",
+      "notes": [
+        "Bahan belajar pribadi untuk Dr. Hos Arie Sibarani, bukan kisi-kisi resmi seleksi. Fokus pada ketepatan dasar hukum, analisis bukti dan rancangan perbaikan.",
+        "Gunakan pengalaman asesor dan karya digital yang dapat dibuktikan. Pisahkan capaian pribadi dari usulan program."
+      ],
+      "src": [
+        "seleksi"
+      ]
+    },
+    {
+      "title": "Belajar 30 menit setiap hari",
+      "tag": "PANDUAN PENGGUNAAN",
+      "type": "steps",
+      "items": [
+        [
+          "10 menit",
+          "Baca materi dan buka pasal rujukannya"
+        ],
+        [
+          "10 menit",
+          "Jawab satu kasus tanpa melihat catatan"
+        ],
+        [
+          "5 menit",
+          "Rekam jawaban wawancara 90 detik"
+        ],
+        [
+          "5 menit",
+          "Koreksi jawaban dan catat bukti pendukung"
+        ]
+      ],
+      "bottom": "Ulangi siklus 14 hari. Catatan pembicara memuat penjelasan dan tautan sumber.",
+      "notes": [
+        "Awali sesi berikutnya dengan mengingat tiga konsep kemarin tanpa membuka slide. Periksa apakah jawaban menyebut dasar, bukti, langkah dan ukuran hasil.",
+        "Jadwal ini rancangan belajar pribadi. Sesuaikan dengan jadwal tes dari panitia."
+      ]
+    },
+    {
+      "title": "Minggu pertama: pahami aturan dan bukti",
+      "tag": "AGENDA HARI 1–7",
+      "type": "table",
+      "headers": [
+        "Hari",
+        "Materi dan slide",
+        "Hasil latihan"
+      ],
+      "rows": [
+        [
+          "1",
+          "Peta regulasi dan perubahan, 5–6",
+          "Jelaskan tiga perubahan aturan"
+        ],
+        [
+          "2",
+          "Mandat KAN dan SNP, 7–8",
+          "Bedakan peran pusat dan provinsi"
+        ],
+        [
+          "3",
+          "SPMI–SPME dan siklus, 9–10",
+          "Uraikan enam tahap"
+        ],
+        [
+          "4",
+          "Bukti dan data mutu, 11–12",
+          "Tulis pertanyaan verifikasi"
+        ],
+        [
+          "5",
+          "Akreditasi dan bias, 13–14",
+          "Uji bukti yang bertentangan"
+        ],
+        [
+          "6",
+          "RTL dan temuan berulang, 15–16",
+          "Tulis rekomendasi operasional"
+        ],
+        [
+          "7",
+          "Guru dan nalar kritis, 17–18",
+          "Rancang satu tugas HOTS"
+        ]
+      ],
+      "notes": [
+        "Buka daftar sumber pada slide 35–36 untuk menelaah aturan. Prioritaskan penerapan konsep, kemudian perkuat hafalan nomor dan pasal."
+      ]
+    },
+    {
+      "title": "Minggu kedua: rancang perbaikan mutu",
+      "tag": "AGENDA HARI 8–14",
+      "type": "table",
+      "headers": [
+        "Hari",
+        "Materi dan slide",
+        "Hasil latihan"
+      ],
+      "rows": [
+        [
+          "8",
+          "Pengembangan guru, 19",
+          "Rancang pendampingan"
+        ],
+        [
+          "9",
+          "Kepala sekolah dan coaching, 20–21",
+          "Simulasikan dialog refleksi"
+        ],
+        [
+          "10",
+          "Kolaborasi dan Kepri, 22–23",
+          "Tentukan pembagian peran"
+        ],
+        [
+          "11",
+          "Pilot dan lembar RTL, 24–25",
+          "Isi satu RTL 90 hari"
+        ],
+        [
+          "12",
+          "Indikator dan digitalisasi, 26–27",
+          "Jelaskan manfaat SIMAKS"
+        ],
+        [
+          "13",
+          "Etika, wawancara dan kasus, 28–30",
+          "Rekam jawaban 90 detik"
+        ],
+        [
+          "14",
+          "Kuis dan evaluasi, 31–34",
+          "Ulang bagian yang lemah"
+        ]
+      ],
+      "notes": [
+        "Berlatih berbicara sejak hari pertama. Pada hari 14, rekam ulang jawaban awal dan bandingkan ketepatan dasar hukum, bukti dan kejelasan tindakan."
+      ]
+    },
+    {
+      "title": "Peta regulasi yang perlu dikuasai",
+      "tag": "HARI 1",
+      "type": "table",
+      "headers": [
+        "Rujukan",
+        "Pertanyaan yang dijawab"
+      ],
+      "rows": [
+        [
+          "PP 57/2021 jo. PP 4/2022",
+          "Apa acuan mutu nasional?"
+        ],
+        [
+          "Permendikdasmen 14/2026",
+          "Siapa menjalankan akreditasi dan bagaimana mekanismenya?"
+        ],
+        [
+          "Permendikdasmen 21/2026",
+          "Bagaimana SPMI dan SPME saling menguatkan?"
+        ],
+        [
+          "Permendikdasmen 21/2025",
+          "Kompetensi apa yang harus dimiliki guru dan kepala sekolah?"
+        ],
+        [
+          "Permendikdasmen 1/2026 dan 26/2025",
+          "Bagaimana pembelajaran dan pengelolaan mendukung mutu?"
+        ]
+      ],
+      "bottom": "21/2025 mengatur standar tenaga kependidikan. 21/2026 mengatur sistem penjaminan mutu.",
+      "notes": [
+        "Baca regulasi sesuai pertanyaan yang hendak dijawab. Nomor yang sama dengan tahun berbeda tidak boleh dipertukarkan.",
+        "Bacaan tambahan: 10/2025 tentang SKL, 7/2025 tentang penugasan kepala sekolah, dan 11/2025 tentang beban kerja guru. Model kompetensi 2023 dipakai selaras dengan standar 2025."
+      ],
+      "src": [
+        "snp",
+        "ban",
+        "spmp",
+        "gtk",
+        "proses",
+        "kelola"
+      ]
+    },
+    {
+      "title": "Perbarui rujukan yang sudah diganti",
+      "tag": "HARI 1",
+      "type": "table",
+      "headers": [
+        "Rujukan lama",
+        "Posisi dalam bahan belajar sekarang"
+      ],
+      "rows": [
+        [
+          "Permendikbud 28/2016",
+          "Dicabut oleh 9/2022. Pelajari SPMP melalui 21/2026"
+        ],
+        [
+          "Permendikbudristek 38/2023",
+          "Dicabut oleh Permendikdasmen 14/2026"
+        ],
+        [
+          "Permendiknas 13/2007 dan 16/2007",
+          "Dicabut oleh Permendikdasmen 21/2025"
+        ],
+        [
+          "Permendikbudristek 16/2022",
+          "Dicabut oleh Permendikdasmen 1/2026"
+        ],
+        [
+          "Permendikbudristek 47/2023",
+          "Dicabut oleh Permendikdasmen 26/2025"
+        ]
+      ],
+      "bottom": "Simpan nomor, tahun, pokok aturan dan statusnya dalam satu kartu belajar.",
+      "notes": [
+        "Konsep lama dapat dibahas sebagai sejarah kebijakan. Jangan mengutipnya sebagai kewajiban terbaru.",
+        "Ditelaah 9 Desember 2026. Instrumen dan pedoman seleksi mengikuti dokumen resmi yang berlaku saat tes."
+      ],
+      "src": [
+        "old",
+        "ban",
+        "gtk",
+        "proses",
+        "kelola"
+      ]
+    },
+    {
+      "title": "Mandat KAN PF Provinsi memiliki batas",
+      "tag": "HARI 2",
+      "type": "columns",
+      "leftTitle": "Kedudukan dan tugas",
+      "left": [
+        "Membantu BSANP dalam pelaksanaan akreditasi di provinsi",
+        "Berada di bawah dan bertanggung jawab kepada BSANP",
+        "Membantu KAN PF dan berkoordinasi dengan asesor"
+      ],
+      "rightTitle": "Implikasi untuk jawaban seleksi",
+      "right": [
+        "Rujuk pedoman Ketua KAN PF untuk rincian tugas",
+        "Bedakan KAN PF pusat dengan KAN PF Provinsi",
+        "Usulkan tindak lanjut sesuai kewenangan tiap lembaga"
+      ],
+      "bottom": "Dasar: 14/2026 Pasal 24–27. Masa jabatan anggota provinsi empat tahun, Pasal 32.",
+      "notes": [
+        "BSANP merupakan badan nonstruktural. KAN PF Provinsi membantu pelaksanaan akreditasi di bawah BSANP, bukan dinas daerah.",
+        "Pasal 54 menempatkan penetapan status dan peringkat pada KAN PF/KAN PNF. Jangan menganggap anggota provinsi dapat menetapkan hasil secara pribadi. Tugas operasional mengikuti pedoman dan mandat."
+      ],
+      "src": [
+        "ban"
+      ]
+    },
+    {
+      "title": "SNP menghubungkan layanan dan hasil belajar",
+      "tag": "HARI 2",
+      "type": "columns",
+      "leftTitle": "Delapan standar",
+      "left": [
+        "Kompetensi lulusan, isi, proses dan penilaian pendidikan",
+        "Tenaga kependidikan, sarana dan prasarana",
+        "Pengelolaan dan pembiayaan"
+      ],
+      "rightTitle": "Cara membaca hubungan",
+      "right": [
+        "Kompetensi guru mendukung kualitas pembelajaran",
+        "Kepemimpinan mengarahkan sumber daya dan supervisi",
+        "Capaian murid memberi umpan balik bagi perbaikan layanan"
+      ],
+      "bottom": "Latihan: hubungkan standar proses, kompetensi guru dan hasil belajar dalam satu contoh.",
+      "notes": [
+        "Daftar standar mengacu PP 57/2021 sebagaimana diubah PP 4/2022. Peraturan turunan merinci masing-masing standar.",
+        "Hubungan pada kolom kanan adalah kerangka analisis. Uji dugaan sebab melalui bukti praktik, karakteristik murid dan sumber daya. Satu skor tidak cukup membuktikan sebab-akibat."
+      ],
+      "src": [
+        "snp",
+        "skl",
+        "proses"
+      ]
+    },
+    {
+      "title": "SPMI dan SPME membentuk umpan balik",
+      "tag": "HARI 3",
+      "type": "table",
+      "headers": [
+        "Aspek",
+        "SPMI",
+        "SPME"
+      ],
+      "rows": [
+        [
+          "Pelaksana",
+          "Satuan pendidikan dengan dukungan pemangku kepentingan",
+          "Lembaga nonstruktural yang mandiri dan profesional"
+        ],
+        [
+          "Fokus",
+          "Perbaikan mutu internal secara berkelanjutan",
+          "Validasi objektif melalui akreditasi"
+        ],
+        [
+          "Bukti",
+          "Proses dan hasil perbaikan sekolah",
+          "Data dan informasi yang diverifikasi"
+        ],
+        [
+          "Hubungan",
+          "Hasil menjadi dasar penilaian SPME",
+          "Hasil menjadi dasar penyempurnaan SPMI"
+        ]
+      ],
+      "bottom": "Sekolah mengolah umpan balik akreditasi menjadi tindakan pada siklus berikutnya.",
+      "notes": [
+        "Contoh: sekolah mencoba perbaikan asesmen formatif dan merekam hasilnya. Penilai eksternal menguji bukti. Sekolah menindaklanjuti penjelasan hasil akreditasi.",
+        "Hubungan kedua sistem dinyatakan pada Pasal 15. SPMI tidak terbatas pada pengisian aplikasi dan SPME tidak terbatas pada kunjungan."
+      ],
+      "src": [
+        "spmp"
+      ]
+    },
+    {
+      "title": "Enam tahap SPMI dan hasil kerjanya",
+      "tag": "HARI 3",
+      "type": "table",
+      "headers": [
+        "Tahap",
+        "Pertanyaan kerja",
+        "Contoh keluaran"
+      ],
+      "rows": [
+        [
+          "1. Menetapkan",
+          "Standar apa yang menjadi acuan?",
+          "Acuan mutu dan indikator"
+        ],
+        [
+          "2. Memetakan",
+          "Di mana kesenjangannya?",
+          "Profil mutu dan akar masalah"
+        ],
+        [
+          "3. Merencanakan",
+          "Perubahan apa yang akan diuji?",
+          "Program, pemilik tindakan dan anggaran"
+        ],
+        [
+          "4. Melaksanakan",
+          "Apakah tindakan terjadi?",
+          "Praktik dan catatan pelaksanaan"
+        ],
+        [
+          "5. Mengevaluasi",
+          "Apakah tindakan efektif?",
+          "Perbandingan bukti awal dan hasil"
+        ],
+        [
+          "6. Mengendalikan",
+          "Apa yang diperbaiki atau dijaga?",
+          "Koreksi, pencegahan atau pemeliharaan"
+        ]
+      ],
+      "bottom": "Pasal 8: paling sedikit satu siklus per tahun. Keluaran pada tabel adalah contoh penerapan.",
+      "notes": [
+        "Enam tahap bukan enam formulir wajib buatan penyusun. Contoh keluaran membantu memahami fungsi tiap tahap.",
+        "Evaluasi menilai efektivitas, sedangkan pengendalian menetapkan tindakan sesudah evaluasi. PDSA dapat membantu uji perbaikan, tetapi bukan pengganti penyebutan enam tahap dalam ketentuan ini."
+      ],
+      "src": [
+        "spmp"
+      ]
+    },
+    {
+      "title": "Uji klaim mutu dengan bukti yang saling cocok",
+      "tag": "HARI 4",
+      "type": "columns",
+      "leftTitle": "Klaim yang diperiksa",
+      "left": [
+        "“Guru sudah melatih kemampuan bernalar kritis”",
+        "Periksa tugas, observasi kelas dan jawaban murid",
+        "Bandingkan kelas, waktu dan kelompok murid"
+      ],
+      "rightTitle": "Pertanyaan verifikasi",
+      "right": [
+        "Apakah tugas meminta alasan dan penggunaan bukti?",
+        "Siapa yang aktif dan siapa yang masih tertinggal?",
+        "Apa perubahan setelah guru menerima umpan balik?"
+      ],
+      "bottom": "Rencana menunjukkan niat. Observasi dan karya murid membantu menguji pelaksanaannya.",
+      "notes": [
+        "Triangulasi menguji konsistensi bukti, bukan menghitung jumlah lampiran. Sertifikat pelatihan saja belum membuktikan perubahan pembelajaran.",
+        "Ambil sampel proporsional dan lindungi identitas murid. Jika bukti bertentangan, catat ketidakpastian dan cari klarifikasi. Ini latihan penerapan prinsip akurat, objektif dan bermakna."
+      ],
+      "src": [
+        "ban",
+        "gtk"
+      ]
+    },
+    {
+      "title": "Rapor Pendidikan menjadi titik awal analisis",
+      "tag": "HARI 4",
+      "type": "steps",
+      "items": [
+        [
+          "Identifikasi",
+          "Pilih kesenjangan yang berpengaruh pada layanan murid"
+        ],
+        [
+          "Refleksi",
+          "Uji dugaan akar masalah dengan bukti kelas"
+        ],
+        [
+          "Benahi",
+          "Pilih tindakan sesuai masalah dan sumber daya"
+        ],
+        [
+          "Pantau",
+          "Periksa praktik dan hasil pada waktu yang disepakati"
+        ]
+      ],
+      "bottom": "Hubungkan temuan akreditasi, evaluasi diri dan rencana kerja tahunan sekolah.",
+      "notes": [
+        "Bandingkan data dengan tahun, definisi, populasi dan satuan yang jelas. Perubahan instrumen atau peserta dapat memengaruhi hasil.",
+        "26/2025 Pasal 5 mengatur identifikasi, refleksi akar masalah, dan program sebagai solusi. Langkah pantau merupakan pengembangan latihan untuk memastikan evaluasi. Skor rapor bukan dasar tunggal diagnosis individu guru."
+      ],
+      "src": [
+        "kelola",
+        "spmp"
+      ]
+    },
+    {
+      "title": "Akreditasi membaca mutu sepanjang waktu",
+      "tag": "HARI 5",
+      "type": "columns",
+      "leftTitle": "Penilaian dan umpan balik",
+      "left": [
+        "Asesor menilai dokumen serta sumber data yang relevan",
+        "Hasil penilaian mendasari status dan peringkat",
+        "Penjelasan hasil menjadi bahan refleksi mutu"
+      ],
+      "rightTitle": "Pemantauan lanjutan",
+      "right": [
+        "Peringkat yang sama diperpanjang melalui mekanisme automasi",
+        "Perubahan mutu dapat memicu pemeriksaan lapangan",
+        "Pengaduan dan informasi yang dapat dipertanggungjawabkan ditelaah"
+      ],
+      "bottom": "Pelajari Pasal 53–54 dan 58–62. Status dan peringkat pada Pasal 54 berlaku lima tahun.",
+      "notes": [
+        "Automasi menggunakan pemantauan dan analisis data. Sekolah tetap perlu memperbaiki mutu dan menjaga keandalan data.",
+        "Sebutkan pihak yang berwenang menugaskan asesor dan menetapkan hasil. Detail instrumen mengikuti dokumen resmi terbaru, bukan nomor indikator yang diingat dari instrumen lama."
+      ],
+      "src": [
+        "ban"
+      ]
+    },
+    {
+      "title": "Kelola perbedaan bukti secara objektif",
+      "tag": "HARI 5",
+      "type": "columns",
+      "leftTitle": "Kasus latihan",
+      "left": [
+        "Dokumen pembelajaran sekolah terlihat lengkap",
+        "Observasi menemukan sebagian murid pasif",
+        "Guru menyebut keterbatasan waktu dan pendampingan"
+      ],
+      "rightTitle": "Langkah penelaahan",
+      "right": [
+        "Catat fakta dan sumbernya secara terpisah",
+        "Uji pola melalui sampel tambahan yang relevan",
+        "Jelaskan kesimpulan, keterbatasan dan tindak lanjut"
+      ],
+      "bottom": "Pertanyaan HOTS: bukti apa yang dapat mengubah kesimpulan awal Anda?",
+      "notes": [
+        "Jangan langsung menyimpulkan manipulasi. Kesenjangan antara dokumen dan praktik dapat terjadi karena beragam sebab. Uji alternatif penjelasan.",
+        "Kurangi bias reputasi, kedekatan pribadi dan kesan sesaat. Minta alasan penilaian yang tertelusur. Kasus ini hipotetis dan bukan penilaian sekolah tertentu."
+      ],
+      "src": [
+        "ban"
+      ]
+    },
+    {
+      "title": "Rekomendasi harus bisa ditindaklanjuti",
+      "tag": "HARI 6",
+      "type": "columns",
+      "leftTitle": "Rekomendasi terlalu umum",
+      "left": [
+        "“Tingkatkan kualitas pembelajaran”",
+        "Praktik yang perlu berubah belum jelas",
+        "Sekolah kesulitan memilih tindakan dan ukuran hasil"
+      ],
+      "rightTitle": "Contoh yang operasional",
+      "right": [
+        "Guru mencoba tugas yang meminta alasan berbasis bukti",
+        "Kepala sekolah memfasilitasi observasi dan umpan balik",
+        "Tim memeriksa karya murid dengan rubrik yang sama"
+      ],
+      "bottom": "Tambahkan penanggung jawab, tenggat, indikator dan bukti. Target berangkat dari kondisi awal.",
+      "notes": [
+        "Rekomendasi diterjemahkan menjadi rencana kerja sekolah. Contoh pada slide bukan formula skor akreditasi atau kewajiban metode tertentu.",
+        "Rekomendasi harus cukup spesifik untuk dilaksanakan, sekaligus memberi ruang pemilihan strategi sesuai diagnosis dan konteks."
+      ],
+      "src": [
+        "spmp",
+        "kelola"
+      ]
+    },
+    {
+      "title": "Temuan berulang memerlukan diagnosis ulang",
+      "tag": "HARI 6",
+      "type": "table",
+      "headers": [
+        "Kemungkinan masalah",
+        "Bukti yang diperiksa",
+        "Tindak lanjut"
+      ],
+      "rows": [
+        [
+          "Pelaksanaan",
+          "Praktik, waktu, sarana dan keterlaksanaan",
+          "Perbaiki dukungan atau desain tindakan"
+        ],
+        [
+          "Pendampingan",
+          "Umpan balik, intensitas dan tindak lanjut",
+          "Perkuat coaching dan tinjau praktik"
+        ],
+        [
+          "Rekomendasi",
+          "Kejelasan masalah, akar sebab dan kelayakan",
+          "Tajamkan rekomendasi"
+        ],
+        [
+          "Pengukuran",
+          "Kesetaraan rubrik, sampel dan periode",
+          "Perbaiki ukuran hasil"
+        ]
+      ],
+      "bottom": "Mengapa rekomendasi yang sama muncul lagi setelah satu siklus perbaikan?",
+      "notes": [
+        "Jawaban kuat menguji apakah tindakan telah berjalan, pendampingan membantu, dan rekomendasi sesuai akar masalah.",
+        "Empat kemungkinan ini kerangka diagnosis latihan. Beberapa penyebab dapat terjadi bersamaan. Perubahan rubrik atau sampel dapat membuat kemajuan tidak terlihat."
+      ],
+      "src": [
+        "spmp"
+      ]
+    },
+    {
+      "title": "Empat kompetensi guru tampak dalam praktik",
+      "tag": "HARI 7",
+      "type": "table",
+      "headers": [
+        "Kompetensi",
+        "Contoh perilaku yang diamati"
+      ],
+      "rows": [
+        [
+          "Pedagogik",
+          "Menyesuaikan pembelajaran dan asesmen dengan kebutuhan murid"
+        ],
+        [
+          "Kepribadian",
+          "Menjadi teladan, mengelola emosi dan merefleksikan praktik"
+        ],
+        [
+          "Sosial",
+          "Berkomunikasi dan bekerja sama dengan murid, sejawat serta orang tua"
+        ],
+        [
+          "Profesional",
+          "Menguasai materi secara mendalam dan kontekstual"
+        ]
+      ],
+      "bottom": "Dasar utama: 21/2025 Pasal 5 dan 8. Model kompetensi 2626/2023 membantu pemetaan.",
+      "notes": [
+        "Pisahkan kualifikasi dengan kompetensi. Ijazah dan sertifikat memenuhi jenis persyaratan tertentu. Kemampuan mengajar perlu dibaca melalui praktik.",
+        "Pilih kompetensi prioritas dari kesenjangan teramati. Penguasaan teknologi dilihat dari dukungannya pada pembelajaran, bukan jumlah aplikasi yang digunakan."
+      ],
+      "src": [
+        "gtk",
+        "guru"
+      ]
+    },
+    {
+      "title": "Bernalar kritis perlu tugas dan rubrik yang tepat",
+      "tag": "HARI 7",
+      "type": "columns",
+      "leftTitle": "Contoh tugas kontekstual",
+      "left": [
+        "Bandingkan dua usulan pengelolaan sampah di pulau kecil",
+        "Pilih usulan dengan bukti yang tersedia",
+        "Jelaskan keterbatasan data dan dampak pilihan"
+      ],
+      "rightTitle": "Aspek rubrik latihan",
+      "right": [
+        "Ketepatan klaim dan relevansi bukti",
+        "Kejelasan alasan dan pertimbangan alternatif",
+        "Kemampuan merevisi jawaban setelah masukan"
+      ],
+      "bottom": "Karakter baik dan nalar kritis dapat tumbuh bersama melalui dialog yang saling menghargai.",
+      "notes": [
+        "HOTS berkaitan dengan tuntutan berpikir. Soal panjang atau sulit belum tentu melatih penalaran tingkat tinggi.",
+        "Contoh rubrik mandiri: skor 0–3 pada tiap aspek dengan deskripsi level yang disepakati. Ini bukan skor akreditasi. Bandingkan karya awal dan akhir dengan tugas setara.",
+        "Jangan memakai kode 1.4.3 tanpa mengecek instrumen, jenjang dan versinya. Fokus pada perilaku berpikir yang dapat diamati."
+      ],
+      "src": [
+        "gtk",
+        "skl",
+        "proses"
+      ]
+    },
+    {
+      "title": "Pengembangan guru perlu berlanjut di kelas",
+      "tag": "HARI 8",
+      "type": "steps",
+      "items": [
+        [
+          "Minggu 1–2",
+          "Petakan kebutuhan dari observasi dan karya murid"
+        ],
+        [
+          "Minggu 3–4",
+          "Belajar bersama, rancang tugas dan simulasikan mengajar"
+        ],
+        [
+          "Minggu 5–6",
+          "Terapkan di kelas, amati dan berikan umpan balik"
+        ],
+        [
+          "Minggu 7–8",
+          "Tinjau hasil, revisi praktik dan berbagi pelajaran"
+        ]
+      ],
+      "bottom": "Rancangan 8 minggu ini contoh. Sesuaikan jadwal, beban kerja dan kebutuhan guru.",
+      "notes": [
+        "Sertifikat membuktikan partisipasi, belum cukup untuk membuktikan dampak. Tinjau perubahan tugas, interaksi belajar dan karya murid.",
+        "Komunitas belajar dapat membahas satu masalah bersama. Sediakan waktu realistis sesuai tugas guru. Hindari laporan tambahan yang tidak digunakan dalam keputusan."
+      ],
+      "src": [
+        "gtk",
+        "beban"
+      ]
+    },
+    {
+      "title": "Kepala sekolah memimpin perbaikan pembelajaran",
+      "tag": "HARI 9",
+      "type": "columns",
+      "leftTitle": "Tiga kompetensi",
+      "left": [
+        "Kepribadian: integritas dan kebiasaan refleksi",
+        "Sosial: pemberdayaan warga dan kerja sama",
+        "Profesional: visi, pembelajaran dan sumber daya"
+      ],
+      "rightTitle": "Bukti kerja yang diperiksa",
+      "right": [
+        "Prioritas sekolah berasal dari evaluasi diri",
+        "Supervisi diikuti percakapan perbaikan",
+        "Program dan anggaran mendukung pembelajaran"
+      ],
+      "bottom": "Dasar: 21/2025 Pasal 13–14, dibaca bersama standar pengelolaan 26/2025.",
+      "notes": [
+        "Keberadaan jadwal supervisi belum menjelaskan manfaatnya. Tanyakan perubahan yang disepakati setelah observasi dan bukti peninjauan hasil.",
+        "Model 7327/2023 membantu refleksi kompetensi. Standar 21/2025 menjadi rujukan utama. Aturan 7/2025 membahas penugasan kepala sekolah, bukan instrumen akreditasi."
+      ],
+      "src": [
+        "gtk",
+        "kelola",
+        "ks",
+        "tugas"
+      ]
+    },
+    {
+      "title": "Coaching membantu guru menemukan langkahnya",
+      "tag": "HARI 9",
+      "type": "steps",
+      "items": [
+        [
+          "Tujuan",
+          "“Perubahan belajar murid apa yang ingin dicapai?”"
+        ],
+        [
+          "Bukti",
+          "“Apa yang terlihat pada karya dan respons murid?”"
+        ],
+        [
+          "Pilihan",
+          "“Strategi mana yang mungkin dicoba minggu ini?”"
+        ],
+        [
+          "Komitmen",
+          "“Bukti apa yang kita tinjau pada pertemuan berikutnya?”"
+        ]
+      ],
+      "bottom": "Gunakan mentoring atau contoh langsung saat guru membutuhkan pengetahuan tertentu.",
+      "notes": [
+        "Coaching membantu refleksi dan pengambilan keputusan melalui pertanyaan. Mentoring dapat memberi contoh berdasarkan pengalaman. Pilih pendekatan sesuai kebutuhan.",
+        "Simulasikan dialog lima menit. Hindari pertanyaan menyalahkan. Pisahkan fungsi pendampingan dari keputusan akreditasi."
+      ],
+      "src": [
+        "gtk"
+      ]
+    },
+    {
+      "title": "Kolaborasi memerlukan pembagian peran",
+      "tag": "HARI 10",
+      "type": "table",
+      "headers": [
+        "Pihak",
+        "Kontribusi dalam rancangan kerja sama"
+      ],
+      "rows": [
+        [
+          "KAN PF Provinsi",
+          "Mendukung mutu pelaksanaan akreditasi sesuai mandat dan pedoman"
+        ],
+        [
+          "KGTK",
+          "Pengembangan kompetensi GTK sesuai tugas dan programnya"
+        ],
+        [
+          "BPMP",
+          "Dukungan penjaminan mutu dan koordinasi dengan pemerintah daerah"
+        ],
+        [
+          "Dinas / Kemenag",
+          "Pembinaan dan dukungan kebijakan sesuai kewenangan"
+        ],
+        [
+          "Sekolah dan pendamping",
+          "Melaksanakan SPMI, menjalankan RTL dan meninjau bukti perubahan"
+        ]
+      ],
+      "bottom": "Rancangan kolaborasi. Komitmen dan akses data disepakati oleh lembaga yang berwenang.",
+      "notes": [
+        "Forum kerja sama dapat membaca pola kebutuhan secara agregat dan meninjau tindak lanjut tanpa menegosiasikan nilai akreditasi.",
+        "Rincian kontribusi KGTK/BPMP perlu diselaraskan dengan tugas resmi dan program yang tersedia. Libatkan Kemenag untuk madrasah sesuai kewenangannya. Penetapan hasil tetap mengikuti mekanisme akreditasi."
+      ],
+      "src": [
+        "ban",
+        "spmp",
+        "gtk"
+      ]
+    },
+    {
+      "title": "Rancang dukungan sesuai konteks kepulauan",
+      "tag": "HARI 10",
+      "type": "table",
+      "headers": [
+        "Konteks yang dipetakan",
+        "Pilihan dukungan",
+        "Bukti yang dipantau"
+      ],
+      "rows": [
+        [
+          "Waktu dan biaya perjalanan",
+          "Klaster dan jadwal kunjungan bersama",
+          "Cakupan serta kesinambungan"
+        ],
+        [
+          "Konektivitas tidak seragam",
+          "Materi unduhan dan kegiatan asinkron",
+          "Akses dan keterlaksanaan"
+        ],
+        [
+          "Kebutuhan guru berbeda",
+          "Pendampingan sesuai diagnosis",
+          "Perubahan praktik prioritas"
+        ],
+        [
+          "Kelompok murid beragam",
+          "Tugas kontekstual dan dukungan inklusif",
+          "Partisipasi dan hasil tiap kelompok"
+        ]
+      ],
+      "bottom": "Hipotesis perencanaan untuk Kepri. Verifikasi dengan data sekolah sebelum memilih sasaran.",
+      "notes": [
+        "Sekolah di Kepri dapat memiliki kebutuhan berbeda. Petakan menurut akses layanan, jenjang dan karakteristik murid menggunakan data sah. Jangan membuat generalisasi tanpa bukti.",
+        "Keadilan dapat memerlukan intensitas bantuan berbeda. Penilaian tetap konsisten dengan standar dan instrumen yang berlaku."
+      ],
+      "src": [
+        "spmp",
+        "ban"
+      ]
+    },
+    {
+      "title": "Usulan program 90 hari yang dapat dievaluasi",
+      "tag": "HARI 11",
+      "type": "steps",
+      "items": [
+        [
+          "Hari 1–15",
+          "Sepakati mandat, mitra, perlindungan data dan sasaran"
+        ],
+        [
+          "Hari 16–30",
+          "Validasi masalah, ukur kondisi awal dan tetapkan RTL"
+        ],
+        [
+          "Hari 31–60",
+          "Jalankan pendampingan guru serta kepala sekolah"
+        ],
+        [
+          "Hari 61–90",
+          "Periksa hasil, koreksi hambatan dan putuskan kelanjutan"
+        ]
+      ],
+      "bottom": "Usulan pribadi. Jumlah sekolah dan target mengikuti pemetaan serta persetujuan lembaga.",
+      "notes": [
+        "Mulai pilot sesuai kapasitas pendampingan. Pilih sekolah dari kebutuhan yang terbukti, bukan kedekatan atau kemudahan akses saja.",
+        "Dalam 90 hari, bedakan perubahan proses awal dengan dampak jangka panjang. Jangan menjanjikan peningkatan peringkat dari satu kegiatan."
+      ],
+      "src": [
+        "spmp",
+        "kelola"
+      ]
+    },
+    {
+      "title": "Contoh lembar rencana tindak lanjut",
+      "tag": "HARI 11",
+      "type": "table",
+      "headers": [
+        "Komponen",
+        "Contoh isian untuk latihan"
+      ],
+      "rows": [
+        [
+          "Masalah dan bukti awal",
+          "6 dari 20 karya murid memuat alasan berbasis bukti"
+        ],
+        [
+          "Dugaan akar masalah",
+          "Tugas belum meminta alasan. Umpan balik kurang spesifik"
+        ],
+        [
+          "Tindakan dan pemilik",
+          "Guru revisi tugas. Kepala sekolah fasilitasi observasi dan refleksi"
+        ],
+        [
+          "Target dan waktu",
+          "8 minggu: minimal 12 dari 20 karya setara memenuhi rubrik"
+        ],
+        [
+          "Bukti dan jadwal tinjau",
+          "Karya anonim, tugas dan rubrik. Tinjau pada minggu 4 dan 8"
+        ],
+        [
+          "Keputusan berikutnya",
+          "Lanjutkan, sesuaikan atau hentikan strategi sesuai bukti"
+        ]
+      ],
+      "bottom": "Angka simulasi. Gunakan rubrik dan sampel setara serta catat perubahan peserta.",
+      "notes": [
+        "Contoh target naik dari 30% menjadi 60%, berarti 30 poin persentase. Jangan menyebutnya peningkatan 30%.",
+        "Lembar riil perlu mencantumkan dukungan, pembiayaan, risiko dan pihak yang menyetujui. Perubahan peserta atau jenis tugas harus dicatat. Perbandingan sebelum-sesudah belum otomatis membuktikan sebab-akibat."
+      ],
+      "src": [
+        "kelola",
+        "spmp"
+      ]
+    },
+    {
+      "title": "Ukur kegiatan, praktik dan hasil secara terpisah",
+      "tag": "HARI 12",
+      "type": "table",
+      "headers": [
+        "Tingkat ukuran",
+        "Contoh indikator",
+        "Cara membaca"
+      ],
+      "rows": [
+        [
+          "Kegiatan",
+          "Guru mengikuti pendampingan",
+          "Menunjukkan jangkauan program"
+        ],
+        [
+          "Praktik",
+          "Guru memberi umpan balik berbasis rubrik",
+          "Menunjukkan perubahan kerja"
+        ],
+        [
+          "Hasil murid",
+          "Karya memuat alasan dan bukti relevan",
+          "Menunjukkan capaian teramati"
+        ],
+        [
+          "Pemerataan",
+          "Kemajuan menurut kelompok atau lokasi",
+          "Menunjukkan siapa yang terbantu"
+        ]
+      ],
+      "bottom": "Tetapkan definisi, sumber, penyebut, frekuensi dan penanggung jawab setiap indikator.",
+      "notes": [
+        "Contoh indikator: karya yang memenuhi kriteria dibagi seluruh karya sah yang dinilai, dikalikan 100%. Catat karya tidak lengkap dan alasan pengecualian.",
+        "Jumlah peserta tidak cukup menjelaskan manfaat. Hasil belajar dipengaruhi banyak faktor. Sertakan konteks, keterlaksanaan dan batas kesimpulan."
+      ]
+    },
+    {
+      "title": "SIMAKS mendukung ketertelusuran bukti",
+      "tag": "HARI 12",
+      "type": "columns",
+      "leftTitle": "Nilai yang dapat ditawarkan",
+      "left": [
+        "Menghubungkan indikator, bukti dan tindak lanjut",
+        "Menampilkan penanggung jawab dan progres",
+        "Membantu melihat bukti yang belum diverifikasi"
+      ],
+      "rightTitle": "Batas yang perlu dijelaskan",
+      "right": [
+        "Posisikan sebagai karya atau alat bantu pribadi",
+        "Status sistem resmi memerlukan penetapan yang berwenang",
+        "Lindungi akses data dan hindari pelaporan berulang"
+      ],
+      "bottom": "Demonstrasikan dengan data simulasi. Klaim manfaat mengikuti hasil uji yang tersedia.",
+      "notes": [
+        "Narasi: saya mengembangkan SIMAKS untuk membantu pengelolaan bukti dan tindak lanjut. Saya menunjukkan fungsi yang sudah tersedia dan menjelaskan fitur yang masih direncanakan.",
+        "Pasal 16–17 mengatur sistem informasi penjaminan mutu. Jangan mengklaim integrasi dengan sistem pemerintah tanpa bukti teknis dan persetujuan. Gunakan data anonim untuk demonstrasi.",
+        "SIMAKS tidak boleh menjadi syarat pribadi untuk memperoleh penilaian atau pendampingan. Pisahkan kepentingan produk dari mandat publik."
+      ],
+      "src": [
+        "spmp"
+      ]
+    },
+    {
+      "title": "Independensi terlihat dalam keputusan",
+      "tag": "HARI 13",
+      "type": "columns",
+      "leftTitle": "Situasi yang diantisipasi",
+      "left": [
+        "Menilai sekolah yang pernah didampingi secara intensif",
+        "Dorongan menaikkan nilai untuk kepentingan pihak lain",
+        "Penawaran produk pribadi kepada sekolah yang dinilai"
+      ],
+      "rightTitle": "Sikap yang dapat diuji",
+      "right": [
+        "Ungkapkan hubungan yang berpotensi menimbulkan konflik",
+        "Ikuti mekanisme pengelolaan konflik dan penugasan",
+        "Pisahkan promosi produk dari proses penilaian"
+      ],
+      "bottom": "Apa yang Anda lakukan jika bukti berbeda dari harapan pemberi tugas?",
+      "notes": [
+        "Jawaban perlu tindakan konkret: catat bukti, ungkapkan konflik, ikuti prosedur penanganan dan pastikan alasan keputusan tertelusur.",
+        "Ini penerapan prinsip independen, akurat, objektif dan akuntabel. Tindakan administratif spesifik mengikuti kode etik serta pedoman resmi."
+      ],
+      "src": [
+        "ban"
+      ]
+    },
+    {
+      "title": "Jawaban 90 detik perlu dasar dan tindakan",
+      "tag": "HARI 13",
+      "type": "steps",
+      "items": [
+        [
+          "15 detik",
+          "Nyatakan masalah dan kepentingan murid"
+        ],
+        [
+          "20 detik",
+          "Sebutkan prinsip atau dasar aturan yang relevan"
+        ],
+        [
+          "35 detik",
+          "Jelaskan bukti, langkah dan pembagian peran"
+        ],
+        [
+          "20 detik",
+          "Tutup dengan ukuran hasil dan batas kewenangan"
+        ]
+      ],
+      "bottom": "Latihan: bagaimana memastikan rekomendasi akreditasi benar-benar meningkatkan mutu?",
+      "notes": [
+        "Contoh jawaban: Saya mulai dari rekomendasi yang paling memengaruhi layanan murid. Hasil SPME menjadi masukan bagi SPMI sehingga perlu diterjemahkan ke rencana kerja. Saya mengusulkan koordinasi dengan pihak pembina untuk memperjelas penanggung jawab, dukungan dan jadwal tinjau. Bukti mencakup perubahan praktik serta karya murid. Dalam peran KAN PF Provinsi saya bekerja sesuai mandat dan menjaga independensi tanpa menjanjikan peringkat.",
+        "Pembagian waktu adalah latihan komunikasi, bukan ketentuan panitia."
+      ],
+      "src": [
+        "spmp",
+        "ban",
+        "kelola"
+      ]
+    },
+    {
+      "title": "Kasus: karakter kuat, nalar perlu tumbuh",
+      "tag": "HARI 13",
+      "type": "columns",
+      "leftTitle": "Situasi hipotetis",
+      "left": [
+        "Interaksi murid santun dan saling membantu",
+        "Tugas cenderung menuntut hafalan",
+        "Sebagian jawaban belum menjelaskan alasan"
+      ],
+      "rightTitle": "Tugas analisis",
+      "right": [
+        "Bukti tambahan apa yang diperlukan?",
+        "Bagaimana menjaga karakter baik sambil mengembangkan HOTS?",
+        "Apa dukungan guru dan kepala sekolah serta ukuran hasilnya?"
+      ],
+      "bottom": "Arah jawaban: diagnosis tugas, dialog berbukti, pendampingan dan peninjauan karya murid.",
+      "notes": [
+        "Jangan menyimpulkan murid tidak mampu berpikir kritis. Tugas mungkin belum memberi kesempatan. Periksa soal, percakapan kelas dan respons guru terhadap alasan murid.",
+        "Usulkan diskusi yang menghargai perbedaan pendapat. Murid menggunakan bukti dan dapat merevisi alasan. Ukur kualitas alasan serta partisipasi sambil menjaga iklim aman."
+      ],
+      "src": [
+        "gtk",
+        "proses"
+      ]
+    },
+    {
+      "title": "Kuis untuk menguji ketepatan pemahaman",
+      "tag": "HARI 14",
+      "type": "list",
+      "items": [
+        [
+          "1",
+          "Sebutkan enam tahap SPMI dan bedakan evaluasi dengan pengendalian"
+        ],
+        [
+          "2",
+          "Siapa yang dibantu KAN PF Provinsi dan kepada siapa ia bertanggung jawab?"
+        ],
+        [
+          "3",
+          "Apakah sertifikat pelatihan membuktikan perubahan praktik guru? Jelaskan"
+        ],
+        [
+          "4",
+          "Apa yang diperiksa jika rekomendasi akreditasi terus berulang?"
+        ],
+        [
+          "5",
+          "Bagaimana menjelaskan SIMAKS sambil menjaga independensi akreditasi?"
+        ]
+      ],
+      "bottom": "Jawab tanpa catatan. Gunakan slide berikut untuk menilai substansi jawaban.",
+      "notes": [
+        "Berikan waktu dua menit per soal. Catat ketidakpastian dan buka sumber setelah selesai.",
+        "Ini latihan mandiri, bukan soal resmi seleksi."
+      ]
+    },
+    {
+      "title": "Pokok jawaban kuis",
+      "tag": "HARI 14",
+      "type": "list",
+      "items": [
+        [
+          "1",
+          "Menetapkan, memetakan, merencanakan, melaksanakan, mengevaluasi, mengendalikan"
+        ],
+        [
+          "2",
+          "Membantu KAN PF dalam akreditasi provinsi, bertanggung jawab kepada BSANP"
+        ],
+        [
+          "3",
+          "Sertifikat menunjukkan partisipasi. Perubahan praktik memerlukan bukti kelas"
+        ],
+        [
+          "4",
+          "Uji pelaksanaan, pendampingan, kecocokan rekomendasi dan pengukuran"
+        ],
+        [
+          "5",
+          "Jelaskan fungsi yang terbukti, status aplikasi dan pemisahan dari penilaian"
+        ]
+      ],
+      "bottom": "Jawaban lengkap memerlukan contoh, bukti dan konsekuensi tindak lanjut.",
+      "notes": [
+        "Nomor 1: evaluasi menilai efektivitas, pengendalian menentukan tindakan korektif, preventif atau pemeliharaan.",
+        "Nomor 2: bedakan kedudukan kelembagaan dengan tugas operasional. Nomor 3–5 adalah penerapan penalaran, bukan kutipan pasal secara harfiah."
+      ],
+      "src": [
+        "spmp",
+        "ban"
+      ]
+    },
+    {
+      "title": "Bangun narasi kontribusi dari bukti pribadi",
+      "tag": "HARI 14",
+      "type": "columns",
+      "leftTitle": "Pengalaman yang relevan",
+      "left": [
+        "Pengalaman asesor BAN-S/M 2018–2022",
+        "Pengalaman penjaminan mutu dan pengembangan GTK",
+        "Pengajaran serta pengembangan SIMAKS dan portofolio digital"
+      ],
+      "rightTitle": "Cara menyampaikannya",
+      "right": [
+        "Tunjukkan peran, tindakan dan dokumen yang sesuai",
+        "Sebutkan hasil yang dapat dibuktikan",
+        "Hubungkan pengalaman dengan kebutuhan mutu Kepri"
+      ],
+      "bottom": "Pisahkan pengalaman yang telah terjadi, fungsi aplikasi yang tersedia dan usulan masa depan.",
+      "notes": [
+        "Draf narasi: Pengalaman asesor membantu saya memahami kesesuaian bukti dengan praktik sekolah. Pengalaman penjaminan mutu dan pengembangan GTK memperkuat perhatian pada tindak lanjut. Melalui SIMAKS, saya mengeksplorasi pengelolaan bukti yang tertelusur. Jika dipercaya, saya akan bekerja sesuai mandat dan berkolaborasi untuk mendukung penilaian objektif serta rekomendasi yang bermanfaat.",
+        "Cocokkan periode dan capaian dengan SK, surat tugas serta bukti karya. Satu pakta integritas penugasan tidak dengan sendirinya membuktikan seluruh masa kerja."
+      ]
+    },
+    {
+      "title": "Nilai kesiapan sebelum mengulang materi",
+      "tag": "HARI 14",
+      "type": "table",
+      "headers": [
+        "Aspek",
+        "Tanda sudah menguasai"
+      ],
+      "rows": [
+        [
+          "Regulasi",
+          "Menyebut dasar relevan dan membedakan aturan lama"
+        ],
+        [
+          "Mandat",
+          "Membedakan penilai, pembina dan pelaksana SPMI"
+        ],
+        [
+          "Analisis bukti",
+          "Menguji alternatif penjelasan sebelum menyimpulkan"
+        ],
+        [
+          "Rencana tindakan",
+          "Menentukan pemilik, waktu dan ukuran hasil"
+        ],
+        [
+          "Integritas",
+          "Menjelaskan penanganan konflik dan batas klaim"
+        ],
+        [
+          "Komunikasi",
+          "Menjawab runtut dalam 90 detik dengan contoh"
+        ]
+      ],
+      "bottom": "Skor mandiri: 0 belum mampu, 1 perlu catatan, 2 mampu memberi contoh. Ulangi aspek 0–1.",
+      "notes": [
+        "Rubrik ini alat refleksi pribadi, bukan standar kelulusan. Jangan mengubah total skor menjadi prediksi lolos.",
+        "Pada putaran berikutnya gunakan kasus berbeda. Minta rekan mempertanyakan dasar hukum, konsistensi bukti dan kelayakan tindak lanjut."
+      ]
+    },
+    {
+      "title": "Bacaan utama: sistem mutu dan akreditasi",
+      "tag": "RUJUKAN",
+      "type": "sources",
+      "sourceKeys": [
+        "spmp",
+        "ban",
+        "snp",
+        "kelola",
+        "portal",
+        "seleksi"
+      ],
+      "bottom": "Klik judul sumber. Baca ketentuan dan lampiran secara utuh untuk pendalaman.",
+      "notes": [
+        "Pemeriksaan sumber pada 9 Desember 2026. Salinan SPMP yang digunakan memuat pengundangan 26 Agustus 2026, BN 594, sesuai penjelasan Portal PMP. Salinan dengan isian pengundangan belum lengkap tidak dipakai sebagai dasar final.",
+        "Dokumen teknis dan pengumuman resmi panitia menjadi acuan jika ada pembaruan setelah bahan disusun."
+      ]
+    },
+    {
+      "title": "Bacaan lanjutan: kompetensi dan pembelajaran",
+      "tag": "RUJUKAN",
+      "type": "sources",
+      "sourceKeys": [
+        "gtk",
+        "proses",
+        "skl",
+        "guru",
+        "ks",
+        "tugas",
+        "beban"
+      ],
+      "bottom": "Bahan belajar mandiri untuk Dr. Hos Arie Sibarani. Ditelaah 9 Desember 2026.",
+      "notes": [
+        "Regulasi dan model kompetensi memiliki fungsi berbeda. Utamakan standar yang berlaku dan gunakan model operasional untuk membantu refleksi serta perencanaan pengembangan.",
+        "Seluruh kasus, target pilot, rubrik, jadwal 14 hari dan rancangan 90 hari merupakan latihan. Bahan ini bukan ketentuan resmi seleksi atau laporan hasil program."
+      ]
+    }
+  ],
+  "sources": {
+    "spmp": [
+      "Permendikdasmen 21/2026, Sistem Penjaminan Mutu Pendidikan",
+      "https://jdih.bgtkntb.id/uploads/Peraturan%20Menteri%20Pendidikan%20Dasar%20dan%20Menengah%20Nomor%2021%20Tahun%202026%20tentang%20Sistem%20Penjaminan%20Mutu%20Pendidikan.pdf"
+    ],
+    "ban": [
+      "Permendikdasmen 14/2026, BSANP dan akreditasi",
+      "https://peraturan.bpk.go.id/Download/414543/Permendikdasmen-no-14-Tahun-2026-Badan%20Standar%20dan%20Akreditasi%20Nasional%20Pendidikan.pdf"
+    ],
+    "gtk": [
+      "Permendikdasmen 21/2025, Standar Tenaga Kependidikan",
+      "https://peraturan.bpk.go.id/Download/397802/Permendikdasmen-no-21-tahun-2025.pdf"
+    ],
+    "kelola": [
+      "Permendikdasmen 26/2025, Standar Pengelolaan",
+      "https://jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/Salinan%20Permendikdasmen%2026%202025%20Standar%20Pengelolaan%20%28JDIH%29.pdf"
+    ],
+    "proses": [
+      "Permendikdasmen 1/2026, Standar Proses",
+      "https://peraturan.bpk.go.id/Details/344196/permendikdasmen-no-1-tahun-2026"
+    ],
+    "skl": [
+      "Permendikdasmen 10/2025, Standar Kompetensi Lulusan",
+      "https://peraturan.bpk.go.id/Details/321419/permendikdasmen-no-10-"
+    ],
+    "snp": [
+      "PP 57/2021 sebagaimana diubah PP 4/2022, SNP",
+      "https://peraturan.bpk.go.id/Details/165024/pp-no-57-tahun-2021"
+    ],
+    "old": [
+      "Status Permendikbud 28/2016, dicabut oleh 9/2022",
+      "https://peraturan.bpk.go.id/Details/224208/permendikbud-no-28-tahun-2016"
+    ],
+    "ks": [
+      "Perdirjen GTK 7327/B.B1/HK.03.01/2023, Model Kompetensi Kepala Sekolah",
+      "https://kspstendik.dikdasmen.go.id/storage/uploads/file-regulasi/1719886170.pdf"
+    ],
+    "guru": [
+      "Perdirjen GTK 2626/B/HK.04.01/2023, Model Kompetensi Guru",
+      "https://gtk.kemendikdasmen.go.id/read-news/panduan-operasional-model-kompetensi-guru-2023"
+    ],
+    "tugas": [
+      "Permendikdasmen 7/2025, Penugasan Guru sebagai Kepala Sekolah",
+      "https://peraturan.bpk.go.id/Details/321145/permendikdasmen-no-7-tahun-2025"
+    ],
+    "beban": [
+      "Permendikdasmen 11/2025, Pemenuhan Beban Kerja Guru",
+      "https://peraturan.bpk.go.id/Details/322487/permendikdasmen-no-11-tahun-2025"
+    ],
+    "portal": [
+      "Portal PMP Kemendikdasmen, Definisi SPMP",
+      "https://pmp.kemendikdasmen.go.id/sistem/definisi"
+    ],
+    "seleksi": [
+      "BSANP, Rekrutmen KAN Provinsi periode 2027–2030",
+      "https://bsanp.go.id/publikasi/pendaftaran-calon-anggota-kan-pf-dan-kan-pnf-provinsi-periode-2027-2030-dibuka"
+    ]
+  }
+}
