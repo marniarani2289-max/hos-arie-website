@@ -24,11 +24,13 @@ const education = [
   { year: "2005", degree: "Sarjana Ilmu Hukum", institution: "Universitas Lampung" },
 ];
 const roles = [
-  { period: "2026 • sekarang", title: "Penelaah Teknis Kebijakan", place: "Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau", text: "Penelaahan data dan bahan kebijakan, koordinasi kemitraan, serta pemantauan dan evaluasi program sesuai bidang penugasan." },
-  { period: "2025–2026", title: "Kepala Kantor", place: "Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau", text: "Perencanaan dan evaluasi program pengembangan kompetensi guru dan tenaga kependidikan, koordinasi kemitraan, serta pengelolaan sumber daya kantor." },
+  { period: "2022–sekarang", title: "Penugasan di KGTK", place: "Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau", text: "Pengabdian dalam pengembangan kompetensi guru dan tenaga kependidikan, kemitraan pendidikan, serta penguatan tata kelola program." },
+  { period: "April 2026–sekarang", title: "Penelaah Teknis Kebijakan", place: "Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau", text: "Penelaahan data dan bahan kebijakan, koordinasi kemitraan, serta pemantauan dan evaluasi program sesuai bidang penugasan." },
+  { period: "1 November 2025–6 April 2026", title: "Kepala Kantor", place: "Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau", text: "Perencanaan dan evaluasi program pengembangan kompetensi guru dan tenaga kependidikan, koordinasi kemitraan, serta pengelolaan sumber daya kantor." },
+  { period: "1 Desember 2024–1 November 2025", title: "Pelaksana Tugas (Plt.) Kepala Kantor", place: "Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau", text: "Pelaksanaan tugas kepemimpinan kantor, koordinasi program pengembangan kompetensi guru dan tenaga kependidikan, serta pengelolaan kegiatan kelembagaan." },
   { period: "2023–2025", title: "Bendahara", place: "Unit kerja guru dan tenaga kependidikan di Kepulauan Riau", text: "Pengelolaan dan penatausahaan keuangan serta penyusunan laporan pertanggungjawaban untuk mendukung pelaksanaan program." },
   { period: "2018–2022", title: "Asesor BAN-S/M", place: "Provinsi Kepulauan Riau", text: "Penelaahan dokumen, pengamatan dan wawancara saat visitasi, pencocokan bukti, serta penyusunan penilaian akreditasi sekolah dan madrasah." },
-  { period: "2015–2022", title: "Penjaminan mutu pendidikan", place: "Lembaga penjaminan mutu pendidikan di Kepulauan Riau", text: "Pengalaman dalam kemitraan dan fasilitasi mutu pendidikan, termasuk koordinasi kerja sama dengan sekolah model." },
+  { period: "2015–2022", title: "Penjaminan Mutu Pendidikan", place: "LPMP/BPMP Provinsi Kepulauan Riau", text: "Pengalaman dalam kemitraan dan fasilitasi mutu pendidikan, termasuk koordinasi kerja sama dengan sekolah model." },
 ];
 const courses = [
   { title: "Manajemen Kepemimpinan Strategis", level: "Pascasarjana • Magister Pendidikan", institution: "Universitas Riau Kepulauan, Batam", text: "Pengembangan ruang pembelajaran daring, bahan ajar, tulisan akademik, dan video mengenai kepemimpinan strategis serta peningkatan mutu pendidikan.", href: "/kelas/manajemen-kepemimpinan-strategis", label: "Buka ruang belajar" },
