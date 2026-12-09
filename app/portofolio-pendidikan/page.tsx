@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./portfolio.module.css";
+import QualityAssuranceLesson from "@/app/components/education/QualityAssuranceLesson";
 
 const title = "Portofolio Pendidikan dan Penjaminan Mutu";
 const description = "Riwayat pendidikan, pengalaman asesor BAN-S/M, pengembangan SIMAKS, pengajaran, dan publikasi Dr. Hos Arie Rhamadhan Sibarani.";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 const navigation = [
   ["Profil", "profil"], ["Pengalaman", "pengalaman"], ["Pengajaran", "pengajaran"],
-  ["Karya unggulan", "karya"], ["Publikasi", "publikasi"], ["Kepemimpinan", "kepemimpinan"],
+  ["Karya unggulan", "karya"], ["Video & materi", "penjaminan-mutu"], ["Publikasi", "publikasi"], ["Kepemimpinan", "kepemimpinan"],
 ] as const;
 const education = [
   { year: "2025", degree: "Doktor Ilmu Syariah", institution: "Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi" },
@@ -91,6 +92,18 @@ export default function EducationPortfolio() {
       </article>
     </div></section>
 
+    <div className={styles.container}>
+      <QualityAssuranceLesson />
+      <div className={styles.callout}>
+        <h3 className={styles.heading3}>Portofolio karya pembelajaran digital</h3>
+        <p>Video dan presentasi ini mendokumentasikan pengembangan materi pembelajaran oleh Dr. Hos Arie Sibarani tentang penjaminan mutu dan tindak lanjut hasil akreditasi. Karya ini menghubungkan pengalaman asesor, kepemimpinan pendidikan, dan pemanfaatan SIMAKS untuk mendukung perbaikan berbasis bukti.</p>
+        <div className={styles.actions}>
+          <Link href="/kelas/manajemen-kepemimpinan-strategis#penjaminan-mutu" className={styles.textLink}>Materi lanjutan di kelas Manajemen Kepemimpinan Strategis</Link>
+          <Link href="/simak#penjaminan-mutu" className={styles.textLink}>Pelajari penerapan bersama SIMAKS</Link>
+        </div>
+      </div>
+    </div>
+
     <section className={`${styles.container} ${styles.section}`} aria-labelledby="development-title">
       <div className={styles.sectionIntro}><p className={styles.eyebrow}>Pengembangan kompetensi</p><h2 id="development-title" className={styles.heading2}>Pendampingan dan kepemimpinan pendidikan.</h2></div>
       <div className={styles.twoColumns}><article className={styles.course}><p className={styles.meta}>Penanggung jawab • 2026</p><h3 className={styles.heading3}>Diklat Bakal Calon Kepala Sekolah</h3><p className={styles.place}>Kantor Guru dan Tenaga Kependidikan Provinsi Kepulauan Riau</p><p>Koordinasi perencanaan, pelaksanaan, dan evaluasi kegiatan, termasuk kerja sama dengan fasilitator, peserta, dan pihak terkait.</p></article><article className={styles.course}><p className={styles.meta}>Peserta pelatihan • 2026</p><h3 className={styles.heading3}>Coaching dan Mentoring</h3><p className={styles.place}>Pusat Pengembangan Sumber Daya Manusia Kemendikdasmen</p><p>Penguatan kompetensi pendampingan dan pengembangan ruang belajar Coaching dan Mentoring berbasis bukti di hossibarani.com.</p><Link href="/coaching-mentoring" className={styles.textLink}>Buka ruang coaching dan mentoring</Link></article></div>
@@ -109,6 +122,6 @@ export default function EducationPortfolio() {
       <div className={styles.callout}><h3 className={styles.heading3}>Pendidikan dan sertifikasi profesi advokat</h3><p>Tanda lulus Ujian Calon Advokat Kongres Advokat Indonesia tahun 2009 dan sertifikat Diklat Khusus Profesi Advokat tahun 2010 di Batam, sesuai dokumen sertifikat.</p></div>
       <div className={styles.callout}><h3 className={styles.heading3}>Penghargaan karya tulis</h3><p>Juara 1 kategori wartawan dalam lomba karya tulis yang diselenggarakan Mahkamah Konstitusi Republik Indonesia.</p></div>
     </section>
-    <section className={styles.closing}><div className={styles.container}><p className={styles.eyebrow}>Ruang kolaborasi</p><h2 className={styles.heading2}>Menata bukti.<br/>Menguatkan pembelajaran.</h2><p>Diskusi mengenai pengajaran, kepemimpinan pendidikan, dan pengembangan sistem pendukung penjaminan mutu.</p><Link href="/contact" className={styles.primary}>Hubungi untuk kolaborasi</Link><p className={styles.note}>Profil diperbarui 7 Desember 2026.</p></div></section>
+    <section className={styles.closing}><div className={styles.container}><p className={styles.eyebrow}>Ruang kolaborasi</p><h2 className={styles.heading2}>Menata bukti.<br/>Menguatkan pembelajaran.</h2><p>Diskusi mengenai pengajaran, kepemimpinan pendidikan, dan pengembangan sistem pendukung penjaminan mutu.</p><Link href="/contact" className={styles.primary}>Hubungi untuk kolaborasi</Link><p className={styles.note}>Profil diperbarui 9 Desember 2026.</p></div></section>
   </div>;
 }
