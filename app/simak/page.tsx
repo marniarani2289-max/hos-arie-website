@@ -1,3 +1,4 @@
+import QualityAssuranceLesson from "@/app/components/education/QualityAssuranceLesson";
 import type { Metadata } from "next";
 import {
   ArrowRight,
@@ -224,6 +225,10 @@ export default function SimakPage() {
           ))}
         </div>
       </section>
+
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 md:px-8">
+        <QualityAssuranceLesson />
+      </div>
 
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-6 md:px-8 lg:py-24">
         <div className="max-w-4xl">
