@@ -16,7 +16,7 @@ export default function QualityAssuranceLesson() {
         <div>
           <div className={styles.video}>
             <iframe
-              src="https://www.youtube-nocookie.com/embed/7qvTix0e99U?rel=0&hl=id&cc_lang_pref=id"
+              src="https://www.youtube-nocookie.com/embed/7qvTixOe99U?rel=0&hl=id&cc_lang_pref=id"
               title="Cetak Biru Penjaminan Mutu Sekolah — Dr. Hos Arie Sibarani"
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -24,7 +24,7 @@ export default function QualityAssuranceLesson() {
               allowFullScreen
             />
           </div>
-          <a className={styles.youtube} href="https://youtu.be/7qvTix0e99U" target="_blank" rel="noopener noreferrer">
+          <a className={styles.youtube} href="https://youtu.be/7qvTixOe99U" target="_blank" rel="noopener noreferrer">
             <ExternalLink size={17} aria-hidden="true" /> Buka di YouTube
           </a>
         </div>
