@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import styles from "./portfolio.module.css";
 import QualityAssuranceLesson from "@/app/components/education/QualityAssuranceLesson";
+import EducationQualityLesson from "@/app/components/education/EducationQualityLesson";
 import KanStudyLink from "@/app/components/education/KanStudyLink";
 
 const title = "Portofolio Pendidikan dan Penjaminan Mutu";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 
 const navigation = [
   ["Profil", "profil"], ["Pengalaman", "pengalaman"], ["Pengajaran", "pengajaran"],
-  ["Karya unggulan", "karya"], ["Video & materi", "penjaminan-mutu"], ["Publikasi", "publikasi"], ["Kepemimpinan", "kepemimpinan"],
+  ["Karya unggulan", "karya"], ["Video & materi", "panduan-penjaminan-mutu"], ["Publikasi", "publikasi"], ["Kepemimpinan", "kepemimpinan"],
 ] as const;
 const education = [
   { year: "2025", degree: "Doktor Ilmu Syariah", institution: "Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi" },
@@ -97,6 +98,7 @@ export default function EducationPortfolio() {
 
     <div className={styles.container}>
       <KanStudyLink />
+      <EducationQualityLesson />
       <QualityAssuranceLesson />
       <div className={styles.callout}>
         <h3 className={styles.heading3}>Portofolio karya pembelajaran digital</h3>

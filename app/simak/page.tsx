@@ -1,4 +1,5 @@
 import QualityAssuranceLesson from "@/app/components/education/QualityAssuranceLesson";
+import EducationQualityLesson from "@/app/components/education/EducationQualityLesson";
 import KanStudyLink from "@/app/components/education/KanStudyLink";
 import type { Metadata } from "next";
 import {
@@ -228,6 +229,7 @@ export default function SimakPage() {
       </section>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-6 md:px-8">
+        <EducationQualityLesson />
         <QualityAssuranceLesson />
         <KanStudyLink />
       </div>
