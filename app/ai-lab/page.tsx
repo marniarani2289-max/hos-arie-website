@@ -39,6 +39,7 @@ const groups = [
     { id: "antislop-title", title: "Anti-Slop", description: "Tinjau kejelasan desain, tulisan, dan kode hasil AI.", href: "/ai-lab/anti-slop", status: "Panduan evaluasi manual" },
   ]},
   { id: "keamanan", title: "Keamanan & analisis aplikasi", description: "Pelajari risiko dan periksa bukti teknis.", items: [
+    { id: "null-sec", title: "NULL//SEC · Cybersecurity Training", description: "Pelajari keamanan jaringan, Linux, analisis log, forensik digital, dan respons insiden melalui kursus serta simulasi defensif di browser. Gunakan hanya lingkungan latihan yang sah dan berizin.", href: "https://null-sec.info/", status: "Platform eksternal · kursus gratis tersedia · sertifikat penyelesaian nonakreditasi" },
     { id: "anthropic-cybersecurity-skills", title: "Anthropic Cybersecurity Skills", description: "Jelajahi lebih dari 800 panduan komunitas untuk agen AI. Gunakan contoh deteksi penipuan email dan respons insiden dalam kelas Hukum Kejahatan Mayantara.", href: "https://github.com/mukul975/Anthropic-Cybersecurity-Skills", status: "Repositori GitHub · proyek komunitas independen" },
     { id: "cve-intelligence-title", title: "CVE Intelligence AI", description: "Pahami kerentanan, konteks aset, dan prioritas perbaikan.", href: "/ai-lab/cve-intelligence", status: "Panduan & latihan" },
     { id: "rea", title: "REA", description: "Telusuri perilaku aplikasi dan bedakan observasi dari dugaan.", href: "/ai-lab/rea", status: "Panduan analisis" },
@@ -139,7 +140,7 @@ export default function AiLabPage() {
                 {group.items.map(item => (
                   <article key={item.id} id={item.id} className="flex scroll-mt-6 flex-col rounded-xl border border-slate-200 bg-white p-5">
                     {item.id === "api-workbench" && <><span id="freellmapi" /><span id="ruangapi" /></>}
-                    <h4 className="text-lg font-bold"><Link href={item.href} className={`inline-flex min-h-11 items-center gap-2 hover:text-amber-800 ${focus}`}>{item.title}<ArrowRight size={16} className="shrink-0" aria-hidden="true" /></Link></h4>
+                    <h4 className="text-lg font-bold"><Link href={item.href} target={item.id === "null-sec" ? "_blank" : undefined} rel={item.id === "null-sec" ? "noopener noreferrer" : undefined} className={`inline-flex min-h-11 items-center gap-2 hover:text-amber-800 ${focus}`}>{item.title}<ArrowRight size={16} className="shrink-0" aria-hidden="true" /></Link></h4>
                     <p className="mt-1 flex-1 text-sm leading-6 text-slate-600">{item.description}</p>
                     <p className="mt-4 border-t border-slate-100 pt-3 text-xs font-medium leading-5 text-slate-600">{item.status}</p>
                   </article>
