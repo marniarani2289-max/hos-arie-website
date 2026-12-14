@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const navigation = [
-  ["Profil", "profil"], ["Pengalaman", "pengalaman"], ["Pengajaran", "pengajaran"],
+  ["Profil", "profil"], ["Kontribusi KAN PF", "kontribusi-kan-pf"], ["Pengalaman", "pengalaman"], ["Pengajaran", "pengajaran"],
   ["Karya unggulan", "karya"], ["Video & materi", "panduan-penjaminan-mutu"], ["Publikasi", "publikasi"], ["Kepemimpinan", "kepemimpinan"],
 ] as const;
 const education = [
@@ -44,6 +44,98 @@ const publications = [
   { title: "Kepemimpinan Transformasional", type: "Buku • 2025", publisher: "Global Aksara Pers", href: "https://jurnal.globalaksarapers.com/index.php/repository/article/view/206" },
 ];
 
+const priorities = [
+  {
+    title: "Akses antarpulau",
+    action: "LPMP Kepri pernah mencatat keterbatasan jadwal kapal antarpulau. Saya akan mengusulkan agar tim memeriksa rute dan jadwal terkini serta menyiapkan jadwal cadangan bersama asesor sebelum visitasi.",
+    measure: "Bandingkan persentase sasaran yang terlayani dan ketepatan waktu per kabupaten/kota. Catat penyebab setiap penundaan.",
+    source: "Renstra LPMP Kepri 2020–2024, akses transportasi (PDF)",
+    href: "https://bpmpkepri.kemendikdasmen.go.id/storage/dokumen/01.%20RENCANA%20STRATEGIS%20LPMP%20KEPRI%202020-2024.pdf#page=22",
+  },
+  {
+    title: "Konsistensi penilaian",
+    action: "Saat bertugas sebagai asesor BAN-S/M, saya mencocokkan dokumen dengan hasil pengamatan dan wawancara. Saya akan mengusulkan latihan bersama agar asesor dapat membahas perbedaan penilaian atas bukti yang sama dengan identitas sekolah disamarkan.",
+    measure: "Bandingkan tingkat kesepakatan antarasesor sebelum dan sesudah latihan pada kasus yang setara.",
+    source: "F2.L.2 · Ringkasan bukti penugasan 2020",
+    href: "#bukti-asesor",
+  },
+  {
+    title: "Manfaat bagi sekolah",
+    action: "Dalam materi “Akreditasi Bagus, Murid Maju?”, saya membahas tindak lanjut hasil akreditasi. Saya akan mengusulkan telaah sampel laporan untuk melihat apakah guru dapat mengenali temuan, bukti, dan praktik yang perlu diperbaiki.",
+    measure: "Hitung proporsi laporan dengan temuan yang jelas dan didukung bukti. Bila data tersedia, periksa tindak lanjut sekolah bersama pihak pembina.",
+    source: "Video dan PDF penjaminan mutu",
+    href: "#panduan-penjaminan-mutu",
+  },
+];
+
+function ContributionPlan() {
+  return (
+    <section id="kontribusi-kan-pf" aria-labelledby="kontribusi-title" className={`${styles.container} ${styles.section}`}>
+      <div className="grid items-start gap-7 lg:grid-cols-[1.45fr_1fr] lg:gap-14">
+        <div>
+          <p className={styles.eyebrow}>Usulan pribadi • KAN PF Provinsi Kepulauan Riau</p>
+          <h2 id="kontribusi-title" className={styles.heading2}>Akreditasi yang berdampak bagi sekolah di kepulauan</h2>
+          <p className="mt-5 max-w-2xl text-lg leading-8">
+            Jika terpilih, saya ingin membantu agar sekolah di pulau kecil mendapat layanan akreditasi yang setara dan umpan balik yang dapat digunakan guru di kelas.
+          </p>
+          <p className="mt-3 font-semibold text-slate-700">Dr. Hos Arie Sibarani</p>
+        </div>
+        <aside className="border-l-4 border-amber-400 bg-amber-50 px-5 py-6 leading-7">
+          <h3 className="text-xl font-semibold text-slate-900">Ruang tugas provinsi</h3>
+          <p className="my-3">Komite Akreditasi Nasional Pendidikan Formal (KAN PF) Provinsi bertanggung jawab kepada BSANP. Komite provinsi membantu KAN PF melaksanakan akreditasi dan berkoordinasi dengan asesor sesuai pedoman Ketua KAN PF. KAN PF menetapkan status dan peringkat akreditasi pendidikan formal.</p>
+          <a className={styles.textLink} href="https://bsanp.go.id/rujukan/permen-14-tahun-2026">Permendikdasmen No. 14 Tahun 2026</a>
+          <p className="mt-1 text-sm text-slate-700">Pasal 24–27, 54, dan 62</p>
+        </aside>
+      </div>
+
+      <div className="mt-10 grid gap-8 lg:grid-cols-3">
+        {priorities.map((item, i) => (
+          <article key={item.href} className="flex flex-col border-t border-slate-300 pt-5 leading-7">
+            <p className={styles.meta}>Prioritas 0{i + 1}</p>
+            <h3 className={styles.heading3}>{item.title}</h3>
+            <p className="mt-3">{item.action}</p>
+            <p className="mt-4 mb-5"><strong className="block text-amber-900">Cara mengukur</strong>{item.measure}</p>
+            <a className={`${styles.textLink} mt-auto self-start`} href={item.href}>{item.source}</a>
+          </article>
+        ))}
+      </div>
+
+      <div className="mt-10 rounded-xl bg-slate-900 p-6 text-white md:p-9">
+        <p className="mb-3 text-sm font-semibold tracking-widest text-amber-300 uppercase">Contoh penerapan • Nalar kritis</p>
+        <h3 className="text-2xl leading-tight font-semibold md:text-3xl">Jika temuan yang sama berulang, apa yang perlu diperiksa?</h3>
+        <div className="mt-5 grid gap-5 leading-7 text-slate-100 md:grid-cols-2 md:gap-10">
+          <p>Misalnya, murid sudah berani berpendapat tetapi masih kesulitan menunjukkan bukti. Saya akan mengajak asesor menelaah apakah laporan menjelaskan kesulitan itu melalui contoh tugas, hasil kerja murid, dan pengamatan di kelas.</p>
+          <p>Sekolah dapat meminta murid membandingkan dua sumber dan menjelaskan pilihannya. Guru lalu membandingkan karya awal dan karya berikutnya dengan rubrik yang sama. Jika belum ada kemajuan, sekolah dapat meninjau kembali tugas dan pendampingan guru.</p>
+        </div>
+      </div>
+
+      <details className={styles.disclosure}>
+        <summary>Digitalisasi, integritas, dan pemetaan mutu</summary>
+        <div className="max-w-4xl leading-7">
+          <p>Dalam mengembangkan <Link href="/simak" className={styles.textLink}>SIMAKS (F2.L.1)</Link>, saya merancang cara menelusuri bukti dan penanggung jawab tiap indikator. Saya ingin membawa pengalaman itu ke dalam usulan pemantauan hambatan melalui sistem resmi. SIMAKS adalah karya pribadi dan penggunaannya di lingkungan lembaga memerlukan persetujuan.</p>
+          <p>Untuk menjaga independensi, saya akan menyatakan potensi konflik kepentingan dan tidak ikut mengambil keputusan terkait aplikasi saya. Saya akan menjaga kerahasiaan data akreditasi dan hanya mengolahnya melalui sistem resmi sesuai hak akses.</p>
+          <p>Dengan izin dan sesuai penugasan, saya akan mengusulkan pemetaan temuan berulang dalam bentuk agregat yang melindungi identitas sekolah dan murid. Melalui jalur resmi, hasilnya dapat membantu BPMP, KGTK, dinas pendidikan, dan pihak terkait memilih prioritas pendampingan serta berbagi praktik baik.</p>
+          <p><a href="#pengalaman" className={styles.textLink}>Riwayat penugasan</a> · <a href="#penjaminan-mutu" className={styles.textLink}>Materi budaya mutu sekolah</a></p>
+        </div>
+      </details>
+      <details className={styles.disclosure}>
+        <summary>Usulan kerja 100 hari pertama dan hasil yang diharapkan</summary>
+        <p>Saya akan mengajukan tahapan ini untuk dibahas bersama komite sesuai pedoman dan penugasan.</p>
+        <dl className="mt-4 grid gap-4 leading-7 sm:grid-cols-[auto_1fr]">
+          <dt className="font-semibold text-amber-900">Hari 1–30</dt>
+          <dd>Menelaah pedoman dan data awal untuk menyusun peta risiko akses, penundaan, dan kesenjangan layanan antarwilayah.</dd>
+          <dt className="font-semibold text-amber-900">Hari 31–60</dt>
+          <dd>Membahas rute bersama asesor, menyusun pilihan jadwal cadangan, dan menyiapkan contoh kasus untuk latihan penilaian.</dd>
+          <dt className="font-semibold text-amber-900">Hari 61–90</dt>
+          <dd>Menguji rancangan pemantauan dengan data simulasi. Menyepakati cara menghitung indikator dan menentukan target berdasarkan kondisi awal.</dd>
+          <dt className="font-semibold text-amber-900">Hari 91–100</dt>
+          <dd>Menyampaikan hasil uji dan usulan perbaikan kepada komite untuk menentukan langkah berikutnya, penanggung jawab, dan waktu peninjauan.</dd>
+        </dl>
+      </details>
+    </section>
+  );
+}
+
 export default function EducationPortfolio() {
   return <div className={styles.page} lang="id">
     <a href="#profil" className={styles.skip}>Langsung ke isi portofolio</a>
@@ -54,7 +146,10 @@ export default function EducationPortfolio() {
           <p className={styles.eyebrow}>Dr. Hos Arie Rhamadhan Sibarani, S.H., M.H.</p>
           <h1 id="portfolio-title" className={styles.heading1}>Pendidikan,<br/>akreditasi, dan<br/>penjaminan mutu.</h1>
           <p className={styles.lead}>Pengalaman sebagai pendidik dan asesor, dipadukan dengan pengembangan sistem digital untuk mendukung mutu pendidikan di wilayah kepulauan.</p>
-          <a href="#karya" className={styles.primary}>Jelajahi karya unggulan</a>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
+            <a href="#karya" className={styles.primary}>Jelajahi karya unggulan</a>
+            <a href="#kontribusi-kan-pf" className="font-semibold text-amber-200 underline underline-offset-4 hover:text-white">Baca usulan kontribusi KAN PF</a>
+          </div>
           <p className={styles.heroNote}>SIMAKS • Pengalaman asesor BAN-S/M • Pembelajaran daring</p>
         </div>
         <figure className={styles.portrait}>
@@ -73,6 +168,8 @@ export default function EducationPortfolio() {
       </div>
     </section>
 
+    <ContributionPlan />
+
     <section id="pengalaman" className={styles.surface} aria-labelledby="experience-title"><div className={`${styles.container} ${styles.section}`}>
       <div className={styles.sectionIntro}><p className={styles.eyebrow}>Pengalaman profesional</p><h2 id="experience-title" className={styles.heading2}>Penugasan dan tanggung jawab.</h2></div>
       <div className={styles.roleList}>{roles.map(role => <article key={role.title} className={styles.role}><p className={styles.meta}>{role.period}</p><div><h3 className={styles.heading3}>{role.title}</h3><p className={styles.place}>{role.place}</p><p>{role.text}</p></div></article>)}</div>
@@ -90,7 +187,7 @@ export default function EducationPortfolio() {
         <div><p className={styles.meta}>F2.L.1 • Pengembangan sistem • 2026</p><h3 className={styles.featureTitle}>SIMAKS</h3><p className={styles.place}>Sistem Monitoring Akreditasi Sekolah</p><p>Dirancang agar tim sekolah dapat mengetahui bukti yang tersedia, dokumen yang perlu dilengkapi, dan penanggung jawab setiap indikator.</p><div className={styles.actions}><Link href="/simak" className={styles.primary}>Kenali SIMAKS</Link><a href="https://simaks.hossibarani.com" className={styles.textLink}>Buka aplikasi</a></div></div>
         <dl className={styles.details}><div><dt>Peran</dt><dd>Pengembang aplikasi dan perancang alur kerja persiapan akreditasi.</dd></div><div><dt>Tindakan</dt><dd>Mengembangkan pencatatan instrumen dan indikator, pembagian tugas, unggah bukti, serta pemantauan status verifikasi.</dd></div><div><dt>Luaran</dt><dd>Aplikasi dengan matriks kemajuan untuk melihat status bukti per indikator dan kebutuhan tindak lanjut.</dd></div></dl>
       </article>
-      <article className={styles.feature}>
+      <article id="bukti-asesor" className={`${styles.feature} scroll-mt-28`}>
         <div><p className={styles.meta}>F2.L.2 • Pengalaman asesor • 2018–2022</p><h3 className={styles.featureTitle}>Visitasi dan penilaian berbasis bukti.</h3><p>Pelaksanaan akreditasi sekolah dan madrasah di Kepulauan Riau melalui telaah dokumen, pengamatan, wawancara, serta pembahasan temuan bersama rekan asesor.</p><p className={styles.note}>Dokumentasi yang ditelaah untuk ringkasan ini berasal dari penugasan tahun 2020.</p></div>
         <div><ul className={styles.evidenceList}><li><strong>1 laporan individu</strong><span>Visitasi SMP Pelita Nusantara Tanjungpinang, sebanyak 6 halaman.</span></li><li><strong>1 rekapitulasi nilai akhir</strong><span>Mencantumkan Hos Arie Rhamadhan Sibarani sebagai Asesor I.</span></li><li><strong>2 pakta integritas</strong><span>Penugasan di SMP Pelita Nusantara dan SDN 007 Ranai Darat pada November 2020.</span></li></ul><details className={styles.disclosure}><summary>Kontribusi dalam proses penilaian</summary><p>Menyusun penilaian butir instrumen dan kesimpulan hasil visitasi, mencatat dasar bukti, serta berkontribusi dalam rekapitulasi nilai akhir. Pakta integritas mendokumentasikan komitmen terhadap objektivitas dan integritas pelaksanaan tugas.</p></details></div>
       </article>
@@ -128,6 +225,6 @@ export default function EducationPortfolio() {
       <div className={styles.callout}><h3 className={styles.heading3}>Pendidikan dan sertifikasi profesi advokat</h3><p>Tanda lulus Ujian Calon Advokat Kongres Advokat Indonesia tahun 2009 dan sertifikat Diklat Khusus Profesi Advokat tahun 2010 di Batam, sesuai dokumen sertifikat.</p></div>
       <div className={styles.callout}><h3 className={styles.heading3}>Penghargaan karya tulis</h3><p>Juara 1 kategori wartawan dalam lomba karya tulis yang diselenggarakan Mahkamah Konstitusi Republik Indonesia.</p></div>
     </section>
-    <section className={styles.closing}><div className={styles.container}><p className={styles.eyebrow}>Ruang kolaborasi</p><h2 className={styles.heading2}>Menata bukti.<br/>Menguatkan pembelajaran.</h2><p>Diskusi mengenai pengajaran, kepemimpinan pendidikan, dan pengembangan sistem pendukung penjaminan mutu.</p><Link href="/contact" className={styles.primary}>Hubungi untuk kolaborasi</Link><p className={styles.note}>Profil diperbarui 9 Desember 2026.</p></div></section>
+    <section className={styles.closing}><div className={styles.container}><p className={styles.eyebrow}>Ruang kolaborasi</p><h2 className={styles.heading2}>Menata bukti.<br/>Menguatkan pembelajaran.</h2><p>Diskusi mengenai pengajaran, kepemimpinan pendidikan, dan pengembangan sistem pendukung penjaminan mutu.</p><Link href="/contact" className={styles.primary}>Hubungi untuk kolaborasi</Link><p className={styles.note}>Portofolio diperbarui 14 Desember 2026.</p></div></section>
   </div>;
 }
