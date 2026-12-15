@@ -1,6 +1,5 @@
 import TuhfatFeature from "@/app/components/TuhfatFeature";
 import BudayaCetakFeature from "@/app/components/BudayaCetakFeature";
-import HomeContact from "./components/home/HomeContact";
 import BiafInvitation from "./components/home/BiafInvitation";
 import type { Metadata } from "next";
 import HeroV6 from "./components/home/HeroV6";
@@ -24,7 +23,6 @@ export default function Home() {
       <SelectedWork />
       <ProgrammeCards />
       <BiafInvitation />
-      <HomeContact />
-    </>
+      </>
   );
 }

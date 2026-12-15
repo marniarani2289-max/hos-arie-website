@@ -1,3 +1,7 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import FooterV3 from "../components/layout/FooterV3";
 import Link from "next/link";
 import { ArrowUpRight, BookOpen, Gavel, Mail, Scale, Users } from "lucide-react";
 
@@ -19,6 +23,20 @@ const engagementLinks = [
 ] as const;
 
 export default function ConstitutionalJusticeFooter() {
+  if (usePathname() === "/constitutional-justice") {
+    return (
+      <FooterV3
+        owner="Constitutional Justice Initiative"
+        notice="Information on this platform supports education and public understanding. It does not constitute legal advice for a particular matter."
+        groups={[
+          { title: "Initiative", links: [["Constitutional Justice", "/constitutional-justice"], ...initiativeLinks.slice(0, 3)] },
+          { title: "Scholarship", links: initiativeLinks.slice(3) },
+          { title: "Engagement", links: [...engagementLinks.slice(1), ["Email", "mailto:riesib8@gmail.com"]] },
+        ]}
+      />
+    );
+  }
+
   return (
     <footer className="relative overflow-hidden border-t border-rose-800/30 bg-[#070b15] text-slate-300">
       <div className="pointer-events-none absolute -bottom-56 -left-44 h-96 w-96 rounded-full border border-amber-300/10" />

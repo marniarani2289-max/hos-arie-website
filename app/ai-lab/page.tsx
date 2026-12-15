@@ -173,12 +173,6 @@ export default function AiLabPage() {
           <p className="mt-5 text-sm leading-6 text-slate-600">Prototype: rancangan awal · Pilot: uji terbatas · Production: digunakan dalam operasional. Label mengikuti dokumentasi sistem, bukan jaminan semua fitur telah tervalidasi.</p>
         </div>
       </section>
-      <section className="bg-amber-100">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-5 px-5 py-8 sm:px-8">
-          <div><h2 className="text-2xl font-bold">Punya masalah untuk diteliti bersama?</h2><p className="mt-2 text-slate-700">Diskusikan kebutuhan riset, pendidikan, atau otomasi institusi.</p></div>
-          <Link href="/contact" className={`inline-flex min-h-12 items-center rounded-lg bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-slate-800 ${focus}`}>Diskusikan kolaborasi</Link>
-        </div>
-      </section>
     </div>
   );
 }

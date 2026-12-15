@@ -1,5 +1,6 @@
 "use client";
 
+import FooterV3 from "../components/layout/FooterV3";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -24,6 +25,20 @@ export default function RajaAliHajiFooter() {
   const pathname = usePathname();
 
   if (pathname.startsWith("/raja-ali-haji/admin")) return null;
+
+  if (pathname === "/raja-ali-haji") {
+    return (
+      <FooterV3
+        owner="Raja Ali Haji Institute"
+        notice="Didirikan oleh Dr. Hos Arie Sibarani · Bagian dari Raja Ali Haji Research Network"
+        groups={[
+          { title: "Institute", links: instituteLinks },
+          { title: "Partisipasi", links: [participationLinks[0], participationLinks[1], ["Email Institute", "mailto:riesib8@gmail.com"]] },
+          { title: "Akademik", links: [participationLinks[3], ["Penelitian", "/research"], ["Publikasi", "/publications"]] },
+        ]}
+      />
+    );
+  }
 
   return (
     <footer className="relative overflow-hidden border-t border-amber-300/15 bg-[#080d18] text-slate-300">

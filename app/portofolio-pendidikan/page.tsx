@@ -150,7 +150,7 @@ export default function EducationPortfolio() {
             <a href="#karya" className={styles.primary}>Jelajahi karya unggulan</a>
             <a href="#kontribusi-kan-pf" className="font-semibold text-amber-200 underline underline-offset-4 hover:text-white">Baca usulan kontribusi KAN PF</a>
           </div>
-          <p className={styles.heroNote}>SIMAKS • Pengalaman asesor BAN-S/M • Pembelajaran daring</p>
+          <p className={styles.heroNote}>SIMAKS • Pengalaman asesor BAN-S/M • Pembelajaran daring<br/>Portofolio diperbarui <time dateTime="2026-12-14">14 Desember 2026</time>.</p>
         </div>
         <figure className={styles.portrait}>
           <Image src="/hos-arie.jpg" alt="Dr. Hos Arie Sibarani" width={560} height={680} priority className={styles.photo}/>
@@ -225,6 +225,5 @@ export default function EducationPortfolio() {
       <div className={styles.callout}><h3 className={styles.heading3}>Pendidikan dan sertifikasi profesi advokat</h3><p>Tanda lulus Ujian Calon Advokat Kongres Advokat Indonesia tahun 2009 dan sertifikat Diklat Khusus Profesi Advokat tahun 2010 di Batam, sesuai dokumen sertifikat.</p></div>
       <div className={styles.callout}><h3 className={styles.heading3}>Penghargaan karya tulis</h3><p>Juara 1 kategori wartawan dalam lomba karya tulis yang diselenggarakan Mahkamah Konstitusi Republik Indonesia.</p></div>
     </section>
-    <section className={styles.closing}><div className={styles.container}><p className={styles.eyebrow}>Ruang kolaborasi</p><h2 className={styles.heading2}>Menata bukti.<br/>Menguatkan pembelajaran.</h2><p>Diskusi mengenai pengajaran, kepemimpinan pendidikan, dan pengembangan sistem pendukung penjaminan mutu.</p><Link href="/contact" className={styles.primary}>Hubungi untuk kolaborasi</Link><p className={styles.note}>Portofolio diperbarui 14 Desember 2026.</p></div></section>
   </div>;
 }

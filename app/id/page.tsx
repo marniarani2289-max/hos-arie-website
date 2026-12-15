@@ -1,6 +1,5 @@
 import TuhfatFeature from "@/app/components/TuhfatFeature";
 import BudayaCetakFeature from "@/app/components/BudayaCetakFeature";
-import HomeContact from "../components/home/HomeContact";
 import HeroV6 from "../components/home/HeroV6";
 import BiafInvitation from "../components/home/BiafInvitation";
 import type { Metadata } from "next";
@@ -25,6 +24,5 @@ export default function IndonesianHomePage() {
     <SelectedWork locale="id" />
     <ProgrammeCards locale="id" />
     <BiafInvitation locale="id" />
-    <HomeContact locale="id" />
   </div>;
 }

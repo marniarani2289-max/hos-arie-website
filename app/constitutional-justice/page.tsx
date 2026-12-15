@@ -437,21 +437,6 @@ export default function ConstitutionalJusticePage() {
           </div>
         </div>
       </section>
-
-      <section className="px-5 pb-20 sm:px-6 md:pb-28 lg:px-8">
-        <div className="relative mx-auto max-w-7xl overflow-hidden bg-slate-950 px-7 py-12 text-white sm:px-12 sm:py-16 lg:px-16">
-          <div className="absolute -right-24 -top-36 h-80 w-80 rounded-full border border-amber-400/15" />
-          <div className="relative grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
-            <div>
-              <Eyebrow light>Engage with the Initiative</Eyebrow>
-              <h2 className="mt-5 max-w-4xl text-3xl font-bold tracking-tight sm:text-5xl">Constitutional justice grows through principled dialogue and serious work.</h2>
-              <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">The Initiative welcomes academic collaboration, constitutional education, public lectures, research, and responsible professional engagement.</p>
-              <p className="mt-5 max-w-3xl text-sm leading-6 text-slate-400">Information on this page is for education and public understanding and does not constitute legal advice for a particular matter.</p>
-            </div>
-            <Link href="/#contact" className="inline-flex items-center justify-center gap-2 rounded-xl bg-rose-900 px-6 py-4 font-semibold transition hover:bg-rose-800">Start a Conversation <ArrowRight size={18} /></Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

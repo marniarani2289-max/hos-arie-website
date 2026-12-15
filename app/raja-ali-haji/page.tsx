@@ -463,20 +463,6 @@ export default function RajaAliHajiInstitutePage() {
           </div>
         </div>
       </section>
-
-      <section className="px-5 pb-20 sm:px-6 md:pb-28 lg:px-8">
-        <div className="relative mx-auto max-w-7xl overflow-hidden bg-slate-950 px-7 py-12 text-white sm:px-12 sm:py-16 lg:px-16">
-          <div className="absolute -right-24 -top-36 h-80 w-80 rounded-full border border-amber-400/15" />
-          <div className="relative grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
-            <div>
-              <Eyebrow light>Build the Institute with Us</Eyebrow>
-              <h2 className="mt-5 max-w-4xl text-3xl font-bold tracking-tight sm:text-5xl">Connect scholarship, community, and the future of Malay civilisation.</h2>
-              <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">We welcome scholars, educators, cultural institutions, and partners interested in courses, research, archives, lectures, and collaborative programmes.</p>
-            </div>
-            <Link href="/#contact" className="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-600 px-6 py-4 font-semibold text-white transition hover:bg-amber-500">Start a Conversation <ArrowRight size={18} /></Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
