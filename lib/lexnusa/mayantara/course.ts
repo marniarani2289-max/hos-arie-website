@@ -1,3 +1,4 @@
+import { cyberLabs } from "./cyber-labs";
 export const coursePath = "/lexnusa/mayantara";
 export const roomPath = coursePath + "/workspace";
 export const courseTitle = "Hukum Kejahatan Mayantara";
@@ -81,7 +82,8 @@ export const assignments = [
     ],
     "suggested": "Minggu 16 · Usulan bobot 25%",
     "title": "UAS · Pendapat hukum pidana terpadu"
-  }
+  },
+  ...cyberLabs
 ] as const;
 export const outcomes = [
   "CPMK-1 · Menjelaskan kategori kejahatan mayantara, asas legalitas, keberlakuan hukum menurut waktu, dan yurisdiksi.",
