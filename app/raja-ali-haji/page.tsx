@@ -220,6 +220,28 @@ export default function RajaAliHajiInstitutePage() {
         </div>
       </section>
 
+      <section id="dari-kopra-ke-peradaban" lang="id" aria-labelledby="kopra-title" className="scroll-mt-24 border-b border-stone-200 bg-[#faf8f2] px-5 py-16 sm:px-6 md:py-20 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <Eyebrow>Video pembelajaran · Sejarah ekonomi Melayu</Eyebrow>
+          <h2 id="kopra-title" className="mt-5 max-w-4xl text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">Dari Kopra ke Peradaban</h2>
+          <p className="mt-4 text-xl leading-8 text-amber-900">Jejak Ekonomi dan Intelektual Kesultanan Riau-Lingga</p>
+          <p className="mt-3 font-semibold text-slate-700">Dr. Hos Arie Sibarani, S.H., M.H.</p>
+          <div className="mt-9 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-start">
+            <div>
+              <div className="aspect-video overflow-hidden rounded-2xl bg-slate-950 shadow-lg">
+                <iframe className="h-full w-full border-0" src="https://www.youtube-nocookie.com/embed/Jyb6FmKL4SA" title="Dari Kopra ke Peradaban — video pembelajaran" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+              </div>
+              <a href="https://youtu.be/Jyb6FmKL4SA" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-amber-800 underline underline-offset-4">Tonton di YouTube <ArrowRight size={16} aria-hidden="true" /><span className="sr-only"> (tab baru)</span></a>
+            </div>
+            <aside className="rounded-2xl border border-amber-900/10 bg-white p-6 sm:p-8">
+              <p className="text-sm font-semibold text-amber-800">21 menit 11 detik · Dialog dan subtitle bahasa Indonesia</p>
+              <h3 className="mt-4 text-2xl font-bold leading-snug text-slate-950">Bagaimana kopra Midai ikut membiayai penerbitan karya Raja Ali Haji?</h3>
+              <p className="mt-4 leading-7 text-slate-700">Ikuti perjalanan kopra dari kebun kelapa di Pulau Midai, Natuna, hingga ke Singapura. Dialog ini menelusuri cara Syarikat Ahmadi mengelola hasil perdagangan dan peran Al-Ahmadiah Press dalam mencetak <em>Kitab Pengetahuan Bahasa</em>.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
       <TuhfatFeature />
       <BudayaCetakFeature context="institute" />
       <RetehVideo context="institute" />
