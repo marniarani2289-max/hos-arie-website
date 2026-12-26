@@ -239,6 +239,19 @@ export default function RajaAliHajiInstitutePage() {
               <p className="mt-4 leading-7 text-slate-700">Ikuti perjalanan kopra dari kebun kelapa di Pulau Midai, Natuna, hingga ke Singapura. Dialog ini menelusuri cara Syarikat Ahmadi mengelola hasil perdagangan dan peran Al-Ahmadiah Press dalam mencetak <em>Kitab Pengetahuan Bahasa</em>.</p>
             </aside>
           </div>
+          <section id="materi-kopra" aria-labelledby="kopra-pdf-title" className="mt-8 scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
+            <div className="flex flex-wrap items-center justify-between gap-5">
+              <div>
+                <h3 id="kopra-pdf-title" className="text-xl font-bold text-slate-950">Materi presentasi Dari Kopra ke Peradaban</h3>
+                <p className="mt-1 text-sm text-slate-600">PDF · 25 halaman · 6,8 MB</p>
+              </div>
+              <div className="flex flex-wrap items-center gap-4">
+                <a href="/materials/dari-kopra-ke-peradaban.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4">Buka PDF di tab baru ↗</a>
+                <a href="/materials/dari-kopra-ke-peradaban.pdf" download="Dari_Kopra_ke_Peradaban_Dr_Hos_Arie_Sibarani.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><FileText size={18} aria-hidden="true" /> Unduh PDF</a>
+              </div>
+            </div>
+            <iframe src="/materials/dari-kopra-ke-peradaban.pdf" title="Pratinjau PDF Dari Kopra ke Peradaban" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
+          </section>
         </div>
       </section>
 
