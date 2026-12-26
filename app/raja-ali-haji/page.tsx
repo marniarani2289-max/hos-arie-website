@@ -255,6 +255,18 @@ export default function RajaAliHajiInstitutePage() {
         </div>
       </section>
 
+      <section id="riset-audiovisual" className="mx-auto max-w-6xl px-6 py-8">
+        <div className="rounded-2xl bg-slate-950 p-7 text-white">
+          <h2 className="text-2xl font-bold">Riset audiovisual Melayu</h2>
+          <p className="mt-3 text-slate-200">Pilih tema untuk membuka YouTube Intelligence Studio. Telaah data video, susun catatan, lalu ekspor arsip dari perangkat Anda.</p>
+          <div className="mt-5 flex flex-wrap gap-4">
+            {["Raja Ali Haji", "Kopra Midai dan percetakan Melayu", "Gurindam Dua Belas", "Kesultanan Riau-Lingga"].map(tema => (
+              <a key={tema} className="rounded-lg bg-amber-100 px-4 py-3 font-semibold text-slate-950" href={`https://video.hossibarani.com/youtube.html?topik=${encodeURIComponent(tema)}`}>{tema} ↗</a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <TuhfatFeature />
       <BudayaCetakFeature context="institute" />
       <RetehVideo context="institute" />
