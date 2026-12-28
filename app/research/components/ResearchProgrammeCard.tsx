@@ -68,8 +68,8 @@ export default function ResearchProgrammeCard({
           href={programme.href}
           className="inline-flex items-center font-semibold text-slate-950 transition group-hover:text-amber-700"
         >
-          Explore Research Programme
-          <span className="ml-2 transition group-hover:translate-x-1">
+          Explore {programme.shortTitle}
+          <span aria-hidden="true" className="ml-2 transition group-hover:translate-x-1">
             →
           </span>
         </Link>

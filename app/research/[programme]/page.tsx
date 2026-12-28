@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { researchProgrammes } from "../data/researchProgrammes";
+import { programmeMetadata, ProgrammeSchema, RelatedProgrammes } from "../components/ProgrammeSeo";
+import { flagshipHref, researchProgrammes } from "../data/researchProgrammes";
 
 // The flagship programme already has a dedicated page. The other three
 // programme cards now resolve to their own existing catalogue descriptions.
 const overviewProgrammes = researchProgrammes.filter(
-  (programme) => programme.href !== "/research/malay-ethical-constitutionalism",
+  (programme) => programme.href !== flagshipHref,
 );
 
 export const dynamicParams = false;
@@ -25,12 +26,8 @@ type Props = { params: Promise<{ programme: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const programme = findProgramme((await params).programme);
-  if (!programme) return {};
-  return {
-    title: programme.title,
-    description: programme.description,
-    alternates: { canonical: programme.href },
-  };
+  if (!programme) notFound();
+  return programmeMetadata(programme);
 }
 
 export default async function ResearchProgrammeOverview({ params }: Props) {
@@ -39,6 +36,7 @@ export default async function ResearchProgrammeOverview({ params }: Props) {
 
   return (
     <main className="bg-white">
+      <ProgrammeSchema programme={programme} />
       <section className="bg-slate-950 text-white">
         <div className="mx-auto max-w-7xl px-6 py-20 md:px-8 md:py-28">
           <Link href="/research#research-programmes" className="inline-flex text-sm font-semibold text-amber-400 transition hover:text-amber-300">
@@ -69,6 +67,7 @@ export default async function ResearchProgrammeOverview({ params }: Props) {
           <Link href="/contact" className="rounded-xl border border-slate-300 px-6 py-3 font-semibold text-slate-900 transition hover:border-amber-600">Discuss Research Collaboration</Link>
         </div>
       </section>
+      <RelatedProgrammes currentHref={programme.href} />
     </main>
   );
 }

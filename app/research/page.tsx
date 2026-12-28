@@ -3,6 +3,7 @@ import BudayaCetakFeature from "@/app/components/BudayaCetakFeature";
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { ResearchHubSchema } from "./components/ProgrammeSeo";
 import ResearchProgrammeCard from "./components/ResearchProgrammeCard";
 import { researchProgrammes } from "./data/researchProgrammes";
 
@@ -85,6 +86,7 @@ export default function ResearchPage() {
 
   return (
     <main className="bg-white">
+      <ResearchHubSchema />
       {/* Hero */}
 
       <section className="relative overflow-hidden bg-slate-950 text-white">
@@ -132,6 +134,9 @@ export default function ResearchPage() {
               >
                 View Publications
               </Link>
+              <Link href="/raja-ali-haji" className="self-center text-amber-300 underline">
+                Raja Ali Haji Research Network (RAHRN)
+              </Link>
             </div>
           </div>
         </div>
@@ -145,7 +150,7 @@ export default function ResearchPage() {
       <section className="border-b border-slate-200 bg-slate-50">
         <div className="mx-auto grid max-w-7xl gap-px bg-slate-200 px-6 md:grid-cols-2 md:px-8 lg:grid-cols-4">
           <div className="bg-slate-50 py-10 md:px-8">
-            <p className="text-4xl font-bold text-slate-950">4</p>
+            <p className="text-4xl font-bold text-slate-950">{researchProgrammes.length}</p>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               Core research programmes
             </p>
