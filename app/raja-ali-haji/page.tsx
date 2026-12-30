@@ -11,6 +11,7 @@ import {
   BookOpen,
   CalendarDays,
   CheckCircle2,
+  Download,
   FileText,
   GraduationCap,
   Landmark,
@@ -252,6 +253,30 @@ export default function RajaAliHajiInstitutePage() {
             </div>
             <iframe src="/materials/dari-kopra-ke-peradaban.pdf" title="Pratinjau PDF Dari Kopra ke Peradaban" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
           </section>
+        </div>
+      </section>
+
+      <section id="video-warisan-raja-ali-haji" lang="id" aria-labelledby="warisan-video-title" className="mx-auto mt-10 max-w-6xl scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
+        <p className="text-sm font-bold uppercase tracking-widest text-amber-800">Video pembelajaran</p>
+        <h2 id="warisan-video-title" className="mt-2 text-2xl font-bold leading-tight text-slate-950 sm:text-3xl">Raja Ali Haji, Arsitek Bahasa Indonesia</h2>
+        <p className="mt-2 text-slate-700">Dr. Hos Arie Sibarani · 22 menit 30 detik · Subtitle bahasa Indonesia</p>
+        <div className="mt-5 aspect-video overflow-hidden rounded-xl bg-slate-950">
+          <iframe
+            className="h-full w-full border-0"
+            src="https://www.youtube-nocookie.com/embed/T1FEtAR8eno"
+            title="Raja Ali Haji, Arsitek Bahasa Indonesia — video pembelajaran"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <a href="/materials/raja-ali-haji-pembelajaran.mp4" download="Raja_Ali_Haji_Pembelajaran.mp4" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800">
+            <Download size={18} aria-hidden="true" /> Unduh video (MP4 · 51,8 MB)
+          </a>
+          <a href="/materials/raja-ali-haji-pembelajaran.mp4" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-amber-800 underline underline-offset-4"><PlayCircle size={18} aria-hidden="true" /> Putar MP4 langsung<span className="sr-only"> (tab baru)</span></a>
+          <a href="https://youtu.be/T1FEtAR8eno" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold text-amber-800 underline underline-offset-4">Tonton di YouTube <ArrowRight size={16} aria-hidden="true" /><span className="sr-only"> (tab baru)</span></a>
         </div>
       </section>
 
