@@ -255,6 +255,20 @@ export default function RajaAliHajiInstitutePage() {
         </div>
       </section>
 
+      <section lang="id" id="warisan-intelektual-raja-ali-haji" aria-labelledby="warisan-pdf-title" className="mx-auto my-10 max-w-6xl scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
+            <div className="flex flex-wrap items-center justify-between gap-5">
+              <div>
+                <h2 id="warisan-pdf-title" className="text-xl font-bold text-slate-950">Warisan Intelektual Raja Ali Haji</h2>
+                <p className="mt-1 text-sm text-slate-600">Dr. Hos Arie Sibarani · PDF · 15 halaman · 22,8 MB</p>
+              </div>
+              <div className="flex flex-wrap items-center gap-4">
+                <a href="/materials/warisan-intelektual-raja-ali-haji.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4">Buka PDF di tab baru ↗</a>
+                <a href="/materials/warisan-intelektual-raja-ali-haji.pdf" download="Warisan_Intelektual_Raja_Ali_Haji_Dr_Hos_Arie_Sibarani.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><FileText size={18} aria-hidden="true" /> Unduh PDF</a>
+              </div>
+            </div>
+            <iframe src="/materials/warisan-intelektual-raja-ali-haji.pdf#view=FitH" title="Pratinjau PDF Warisan Intelektual Raja Ali Haji" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
+          </section>
+
       <section id="riset-audiovisual" className="mx-auto max-w-6xl px-6 py-8">
         <div className="rounded-2xl bg-slate-950 p-7 text-white">
           <h2 className="text-2xl font-bold">Riset audiovisual Melayu</h2>

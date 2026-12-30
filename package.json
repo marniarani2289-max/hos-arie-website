@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/assemble-warisan.mjs && next dev",
+    "build": "node scripts/assemble-warisan.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "e2e:crm": "node tests/lexnusa-crm-e2e.mjs",
