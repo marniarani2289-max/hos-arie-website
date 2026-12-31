@@ -15,7 +15,7 @@ writeFileSync(`public/materials/${name}.pdf`, pdf);
 const video = Buffer.concat(Array.from({ length: 18 }, (_, i) =>
   readFileSync(`materials/raja-ali-haji-video/part${String(i).padStart(2, "0")}`)
 ));
-if (createHash("sha256").update(video).digest("hex") !== "a080f85d92933feeb0e3bc41babadca3b1f383943be88ea4c3d264dd651f1f69") {
+if (createHash("sha256").update(video).digest("hex") !== "db7dbfe53a66c8db2c9aacfe86c43fbf277691dcd78047010025c9091196a8b5") {
   throw new Error("Berkas video pembelajaran Raja Ali Haji tidak lengkap.");
 }
 writeFileSync("public/materials/raja-ali-haji-pembelajaran.mp4", video);
