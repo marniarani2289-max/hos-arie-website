@@ -1,5 +1,6 @@
 "use client";
 
+import Footer from "../folio/Footer";
 import Link from "next/link";
 import { Allura } from "next/font/google";
 import { usePathname } from "next/navigation";
@@ -102,6 +103,10 @@ function motto(path: string) {
 
 export default function FooterV3({ groups, owner = "Dr. Hos Arie Sibarani", notice }: FooterProps) {
   const path = usePathname();
+  if (!groups && (path === "/" || path === "/id")) {
+    return <Footer id={path === "/id"} />;
+  }
+
   const prefix = path === "/id" || path.startsWith("/id/") ? "/id" : "";
   const id = !!prefix || path === "/portofolio-pendidikan" || path.startsWith("/ai-lab") || path === "/raja-ali-haji";
   const [first, second] = motto(path);

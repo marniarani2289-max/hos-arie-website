@@ -1,5 +1,6 @@
 "use client";
 
+import Header from "../folio/Header";
 import Link from "next/link";
 import { journals } from "@/lib/journals";
 import { usePathname } from "next/navigation";
@@ -33,6 +34,10 @@ export default function NavbarClient({ participant }: { participant: Participant
   const bilingualPaths = ["/", "/about", "/research", "/publications", "/contact"];
   const languagePath = bilingualPaths.includes(basePath) ? basePath : "/";
   const localize = (href: string) => isIndonesian && bilingualPaths.includes(href) ? `/id${href === "/" ? "" : href}` : href;
+
+  if (pathname === "/" || pathname === "/id") {
+    return <Header id={isIndonesian} member={!!participant} />;
+  }
 
   if (
     pathname === "/biaf" || pathname.startsWith("/biaf/") ||
