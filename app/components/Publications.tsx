@@ -9,6 +9,71 @@ type Publication = {
   featured?: boolean;
 };
 
+const articles = [
+  {
+    "doi": "10.1051/bioconf/202626207018",
+    "title": "Integration of Port State Measures and Fisheries Corporations: A Compliance-Based Preventive Effort to Prevent Crew Slavery",
+    "authors": "Suryadi Suryadi, Taruna Prakarsa, Dahlan Dahlan, Hos Arie Rhamadhan Sibarani",
+    "year": "2026",
+    "journal": "BIO Web of Conferences"
+  },
+  {
+    "doi": "10.33394/j-ps.v14i3.20928",
+    "title": "Integrating Augmented Reality into Problem-Based Learning: Effects on Elementary School Students' Critical Thinking in Science",
+    "authors": "Yuni Krisnawati, Sandra Arhesa, Hos Arie Rhamadhan Sibarani, Ady Akbar, Achmad Salido",
+    "year": "2026",
+    "journal": "Prisma Sains : Jurnal Pengkajian Ilmu dan Pembelajaran Matematika dan IPA IKIP Mataram"
+  },
+  {
+    "doi": "10.30659/akta.v13i1.47367",
+    "title": "From Sacred to Marketed: How Economic Value Has Diminished the Meaning of Traditional Cultural Expressions",
+    "authors": "Marnia Rani, Hos Arie Rhamadhan Sibarani, Anastasia Wiwik Swastiwi, Lia Nuraini, Muhammad Fajar Hidayat",
+    "year": "2026",
+    "journal": "JURNAL AKTA"
+  },
+  {
+    "doi": "10.31289/mercatoria.v18i1.14193",
+    "title": "Legal Liability of E-Commerce Site Against Sales of Counterfeit Trademarks Products",
+    "authors": "Marnia Rani, Hos Arie Rhamadhan Sibarani, Anastasia Wiwik Swastiwi, Dewi Haryanti",
+    "year": "2025",
+    "journal": "JURNAL MERCATORIA"
+  },
+  {
+    "doi": "10.59653/jmisc.v3i02.1619",
+    "title": "Islamic Constitutionalism Values: A Study of al-Muqaddimah fi Intizam Waza'if al Malik, Tsamarat al Muhimmah Diyafah Li al Umara Wa al Kubara' Ahl Hakim and Gurindam Dua Belas Raja Ali Haji",
+    "authors": "Hos Arie Rhamadan Sibarani, M. Hasbi Umar, Rahmi Hidayati",
+    "year": "2025",
+    "journal": "Journal of Modern Islamic Studies and Civilization"
+  },
+  {
+    "doi": "10.31629/takzimjpm.v2i1.3911",
+    "title": "PENDAMPINGAN PERMOHONAN PENDAFTARAN MEREK SECARA ELEKTRONIK BAGI UMKM DI KOTA TANJUNGPINANG",
+    "authors": "Marnia Rani, Hos Arie Rhamadhan Sibarani, Batara Adi Pratama",
+    "year": "2022",
+    "journal": "Takzim : Jurnal Pengabdian Masyarakat"
+  },
+  {
+    "doi": "10.4108/eai.18-9-2022.2326032",
+    "title": "Arrangements as a Legal Protection Against Traditional Cultural Expression of Malay Traditional Communities In Kepulauan Riau Province",
+    "authors": "Marnia Rani, Hos Arie Sibarani",
+    "year": "2022",
+    "journal": "Proceedings of the 1st International Conference on Social-Humanities in Maritime and Border Area, SHIMBA 2022, 18-20 September 2022, Tanjung Pinang, Kep. Riau Province, Indonesia"
+  }
+];
+
+const articleList = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  itemListElement: articles.map((p,i) => ({
+    "@type":"ListItem", position:i+1, item:{
+      "@type":"ScholarlyArticle", headline:p.title, identifier:p.doi,
+      url:"https://doi.org/"+p.doi, datePublished:p.year,
+      author:p.authors.split(", ").map(name=>({"@type":"Person",name})),
+      isPartOf:{"@type":"CreativeWork",name:p.journal}
+    }
+  }))
+};
+
 const publications: Publication[] = [
   {
     year: "2026",
@@ -77,6 +142,7 @@ export default function Publications() {
       id="publications"
       className="border-y border-slate-200 bg-stone-50 px-6 py-20 md:px-8 md:py-28"
     >
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleList).replace(/</g,"\\u003c")}} />
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
           <div className="lg:sticky lg:top-28 lg:self-start">
@@ -120,10 +186,21 @@ export default function Publications() {
               >
                 Google Scholar
               </a>
+              <a href="https://ai.hossibarani.com/citation" className="rounded-xl bg-emerald-900 px-5 py-3 text-center font-semibold text-white">Pusat Sitasi RAHRN →</a>
             </div>
           </div>
 
-          <div>
+          <div className="min-w-0">
+            <div id="artikel" className="mb-12">
+              <h2 className="text-2xl font-bold text-slate-950">Artikel jurnal dan prosiding</h2>
+              <p className="mt-2 text-sm text-slate-600">Nama penulis mengikuti metadata penerbit. Pilih DOI untuk membaca sumber asli.</p>
+              {articles.map(p=><article key={p.doi} className="border-b border-slate-200 py-6 [overflow-wrap:anywhere]">
+                <p className="text-sm font-semibold text-emerald-800">{p.year} · {p.journal}</p>
+                <h3 className="my-2 text-lg font-bold text-slate-950">{p.title}</h3>
+                <p className="mb-3 text-sm text-slate-700">{p.authors}</p>
+                <a className="font-semibold text-amber-800 underline" href={"https://doi.org/"+p.doi}>DOI {p.doi}</a>
+              </article>)}
+            </div>
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
                 Featured Work
