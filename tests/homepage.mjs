@@ -43,7 +43,34 @@ try {
       await page.locator(".hs-sources summary").click();
     }
   }
-  console.log("Homepage checks passed");
+  await page.goto(new URL("/dashboard", base).href);
+  const form = page.locator('form[action="/auth/sign-in"]');
+  await form.waitFor({ state: "visible" });
+  assert.equal(new URL(page.url()).pathname, "/login");
+  assert.equal(
+    await form.locator('input[name="next"]').inputValue(),
+    "/dashboard",
+  );
+  for (const width of [305, 320, 360, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 844 });
+    const fits = await form.evaluate(
+      (f) =>
+        f.scrollWidth <= f.clientWidth + 1 &&
+        [
+          ...f.querySelectorAll("input:enabled:not([type=hidden]), button"),
+        ].every((el) => {
+          const b = el.getBoundingClientRect();
+          return (
+            b.width > 0 &&
+            b.left >= 0 &&
+            b.right <= document.documentElement.clientWidth + 1
+          );
+        }),
+    );
+    assert.ok(fits, "login form at " + width);
+  }
+  assert.equal(await form.locator("input:required:invalid").count(), 2);
+  console.log("Homepage and guest login checks passed");
 } finally {
   await browser.close();
 }
