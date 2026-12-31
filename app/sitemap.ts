@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+import { flagshipHref, researchProgrammes } from "./research/data/researchProgrammes";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.hossibarani.com";
   const core: Array<[string, number, MetadataRoute.Sitemap[number]["changeFrequency"]]> = [
@@ -20,7 +22,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/about", 0.9, "monthly"],
     ["/research", 0.95, "monthly"],
     ["/research/budaya-cetak-riau-lingga", 0.85, "monthly"],
-    ["/research/malay-ethical-constitutionalism", 0.95, "monthly"],
     ["/publications", 0.9, "monthly"],
     ["/books", 0.8, "monthly"],
     ["/opinions", 0.9, "weekly"],
@@ -84,6 +85,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/id/publications", 0.85, "monthly"],
     ["/id/contact", 0.7, "yearly"],
   ];
+
+  for (const programme of researchProgrammes) {
+    core.push([programme.href, programme.href === flagshipHref ? 0.95 : 0.85, "monthly"]);
+  }
 
   return core.map(([path, priority, changeFrequency]) => ({
     url: `${base}${path}`,

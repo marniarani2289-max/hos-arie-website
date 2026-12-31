@@ -10,6 +10,8 @@ export type ResearchProgramme = {
   topics: string[];
 };
 
+export const flagshipHref = "/research/malay-ethical-constitutionalism";
+
 export const researchProgrammes: ResearchProgramme[] = [
   {
     number: "01",
@@ -21,7 +23,7 @@ export const researchProgrammes: ResearchProgramme[] = [
       "A long-term research programme reconstructing Raja Ali Haji as a constitutional thinker and recovering the constitutional tradition of the nineteenth-century Malay world.",
     contribution:
       "Develops an original framework of ethical authority, justice, consultation, accountability, public responsibility, and limitation of power.",
-    href: "/research/malay-ethical-constitutionalism",
+    href: flagshipHref,
     topics: [
       "Raja Ali Haji",
       "Malay Constitutional Thought",

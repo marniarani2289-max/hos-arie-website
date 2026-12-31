@@ -1,18 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Malay Ethical Constitutionalism",
-  description:
-    "A long-term research programme recovering Raja Ali Haji's constitutional thought and developing Malay Ethical Constitutionalism as a contribution to global constitutional theory.",
-  alternates: { canonical: "/research/malay-ethical-constitutionalism" },
-  openGraph: {
-    title: "Malay Ethical Constitutionalism",
-    description: "Raja Ali Haji's constitutional thought reconstructed as a contribution to global constitutional theory.",
-    url: "/research/malay-ethical-constitutionalism",
-    type: "article",
-  },
-};
+import { programmeMetadata, ProgrammeSchema, RelatedProgrammes } from "../components/ProgrammeSeo";
+import { flagshipHref, researchProgrammes } from "../data/researchProgrammes";
+
+const programme = researchProgrammes.find((entry) => entry.href === flagshipHref);
+if (!programme) throw new Error("Flagship programme is missing from the research catalogue");
+
+export const metadata: Metadata = programmeMetadata(programme);
 
 const navigationItems = [
   { name: "Overview", href: "#overview" },
@@ -67,6 +62,7 @@ const researchOutputs = [
 export default function MalayEthicalConstitutionalismPage() {
   return (
     <main className="bg-white">
+      <ProgrammeSchema programme={programme!} />
       {/* Hero */}
 
       <section className="border-b border-slate-200 bg-slate-950 text-white">
@@ -784,6 +780,7 @@ export default function MalayEthicalConstitutionalismPage() {
           </article>
         </div>
       </section>
+      <RelatedProgrammes currentHref={flagshipHref} />
     </main>
   );
 }
