@@ -13,7 +13,7 @@ try {
     assert.equal(await page.locator(".hs-home").getAttribute("lang"), lang);
     assert.equal(await page.locator("h1").count(), 1);
     for (const width of [
-      320, 360, 375, 390, 414, 540, 768, 769, 800, 900, 1024, 1025, 1080, 1152,
+      305, 320, 360, 375, 390, 414, 540, 768, 769, 800, 900, 1024, 1025, 1080, 1152,
       1153, 1280, 1440, 1920,
     ]) {
       await page.setViewportSize({ width, height: 800 });

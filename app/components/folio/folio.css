@@ -759,3 +759,9 @@ html:has(#hs-directory[open]) {
 .hs .hs-record {
   min-height: var(--target);
 }
+
+/* Desktop scrollbars can reduce the usable width below the site's 320px floor. */
+body:has(.hs-home),
+body:has(.hs-login) {
+  min-inline-size: 0;
+}

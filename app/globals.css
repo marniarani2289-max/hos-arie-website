@@ -331,8 +331,3 @@ h3,
   }
   .no-print { display: none !important; }
 }
-
-/* These views fit narrow screens even when a scrollbar consumes inline space. */
-body:has(.hs-home, .hs-login) {
-  min-width: 0;
-}
