@@ -762,6 +762,31 @@ html:has(#hs-directory[open]) {
 
 /* Desktop scrollbars can reduce the usable width below the site's 320px floor. */
 body:has(.hs-home),
-body:has(.hs-login) {
+body:has(.hs-login),
+body:has(.hs-dashboard) {
   min-inline-size: 0;
+}
+
+.hs-dashboard h1 {
+  overflow-wrap: anywhere;
+}
+
+/* Keep the toggle in reach while a long disclosure list scrolls. */
+@media (width < 80rem) {
+  .hs-site-nav {
+    display: flex;
+    flex-direction: column;
+    max-height: 100vh;
+    max-height: 100dvh;
+  }
+  .hs-site-nav > nav {
+    flex: none;
+    width: 100%;
+  }
+  .hs-site-nav #mobile-navigation {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    overflow-wrap: anywhere;
+  }
 }
