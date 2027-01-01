@@ -419,3 +419,139 @@
 .rah article summary {
   font-size: 0.84rem;
 }
+.rah .raWatch {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.rah .raWatch > div {
+  padding: 1rem 1.3rem;
+  background: #e4f1ed;
+  border-left: 4px solid var(--sea);
+  border-radius: 6px;
+}
+.rah .raWatch strong {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.rah .raLedger {
+  margin-top: 1rem;
+}
+.rah .raLedger > div {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+  font-size: 0.9rem;
+}
+.rah .raLedger small {
+  display: block;
+  color: #445c67;
+  font-size: 0.8rem;
+}
+.rah .raLedger .raDelta {
+  grid-column: 1/-1;
+  color: #74451e;
+}
+.rah button[aria-pressed="true"] {
+  background: var(--navy);
+  color: white;
+}
+.rah .raSignals {
+  background: #f3f8f7;
+}
+.rah .raSignals label {
+  font-weight: 600;
+  display: block;
+  margin-top: 1.2rem;
+}
+.rah textarea {
+  display: block;
+  background: white;
+  width: 100%;
+  border: 1px solid #9bb3b4;
+  border-radius: 0.5rem;
+  padding: 0.7rem;
+  font:
+    400 1rem/1.5 var(--font-inter),
+    sans-serif;
+  margin-top: 0.4rem;
+  resize: vertical;
+}
+.rah .raLinks details {
+  width: 100%;
+}
+.rah summary {
+  min-height: 44px;
+  padding-block: 0.6rem;
+}
+.rah select {
+  text-overflow: ellipsis;
+  width: auto;
+}
+.rah #visibility select {
+  max-width: 100%;
+}
+@media (max-width: 680px) {
+  .rah .raWatch {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .rah .raWatch > div {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 0.75rem 1rem;
+    align-items: center;
+  }
+  .rah .raWatch strong {
+    grid-area: 1/2/3/3;
+    font-size: 1.3rem;
+  }
+  .rah .raLedger > div {
+    grid-template-columns: 1fr 1fr;
+  }
+  .rah .raLedger > div > div {
+    grid-column: 1/-1;
+  }
+  .rah .raLedger a,
+  .rah .raNav a,
+  .rah .raLinks a,
+  .rah .raIds a,
+  .rah .raActions > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .rah .raNav {
+    justify-content: flex-start;
+    gap: 0.2rem 1.1rem;
+  }
+  .rah .raFilters > *:is(select, input, button, label),
+  .rah #visibility select,
+  .rah details input {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+  .rah .raBox .raBox {
+    padding: 0.8rem;
+  }
+  .rah .raLine > button {
+    max-width: 100%;
+  }
+  .rah .raLinks {
+    gap: 0.25rem 1rem;
+  }
+  .rah .raChart button {
+    font-size: 0.79rem;
+  }
+  .rah .raMap button {
+    padding: 0.55rem 0.2rem;
+  }
+  .rah .raTag {
+    line-height: 2;
+  }
+}

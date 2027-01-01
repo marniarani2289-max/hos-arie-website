@@ -1,4 +1,5 @@
 "use client";
+import { Monitor, Signals } from "./Monitor";
 import IndexLog from "./IndexLog";
 import { useState, useEffect, useRef } from "react";
 import {
@@ -188,6 +189,7 @@ export default function Dashboard({ id }: { id: boolean }) {
   }
   const nav = [
     [t("Ringkasan", "Overview"), "summary"],
+    [t("Indeks", "Index"), "monitor"],
     [t("Publikasi", "Publications"), "works"],
     [t("Kolaborasi", "Collaborations"), "collab"],
     [t("Identitas", "Profiles"), "profiles"],
@@ -204,7 +206,7 @@ export default function Dashboard({ id }: { id: boolean }) {
           <div className="raLine">
             <span className="raTag">
               RAHRN · {t("DASBOR AKADEMIK", "RESEARCH DASHBOARD")}{" "}
-              <small>1.0</small>
+              <small>2.0</small>
             </span>
             <a
               href={id ? "/academic" : "/id/academic"}
@@ -370,6 +372,7 @@ export default function Dashboard({ id }: { id: boolean }) {
             </div>
           </div>
         </section>
+        <Monitor id={id} counts={counts} loading={loading} />
         <section id="works">
           <div className="raLine">
             <h2>
@@ -641,8 +644,8 @@ export default function Dashboard({ id }: { id: boolean }) {
           </h2>
           <p>
             {t(
-              "Uji secara manual dengan pertanyaan yang sama. Pilih Dikutip hanya bila jawaban menautkan artikel yang benar. Riwayat disimpan di peramban ini saja.",
-              "Run the same question manually. Choose Cited only if the answer links to the correct paper. History stays in this browser.",
+              "Gunakan pertanyaan yang sama untuk membandingkan jawaban. Pilih Dikutip hanya bila jawaban menautkan artikel yang benar. Riwayat disimpan di peramban ini saja.",
+              "Use the same question to compare answers. Choose Cited only if the answer links to the correct paper. History stays in this browser.",
             )}
           </p>
           <div className="raBox">
@@ -660,6 +663,7 @@ export default function Dashboard({ id }: { id: boolean }) {
                 </option>
               ))}
             </select>
+            <Signals id={id} paper={paper} key={paper.doi} />
             <blockquote>{prompt}</blockquote>
             <div className="raActions">
               <button
