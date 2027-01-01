@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { articles } from "./catalog";
 import { directory } from "./directory";
+import Image from "next/image";
 import {
   records,
   team,
@@ -39,6 +40,15 @@ type Entry = {
   date: string;
   result: string;
   url: string;
+};
+const profileLogos: Record<string, { src: string; width: number; height: number }> = {
+  "GARUDA": { src: "/images/academic-identities/garuda.webp", width: 448, height: 178 },
+  "SINTA": { src: "/images/academic-identities/sinta.webp", width: 424, height: 198 },
+  "Google Scholar": { src: "/images/academic-identities/google-scholar.webp", width: 308, height: 126 },
+  "ORCID": { src: "/images/academic-identities/orcid.webp", width: 388, height: 168 },
+  "Scopus Author ID": { src: "/images/academic-identities/scopus.webp", width: 324, height: 304 },
+  "Web of Science": { src: "/images/academic-identities/web-of-science.webp", width: 406, height: 168 },
+  "OpenAlex": { src: "/images/academic-identities/openalex.webp", width: 336, height: 104 },
 };
 const memory = "rahrn-academic-v1";
 const engines = ["ChatGPT Search", "Perplexity", "Google AI", "Copilot"];
@@ -616,24 +626,39 @@ export default function Dashboard({ id }: { id: boolean }) {
             {t("Identitas akademik", "Academic identity")}
           </h2>
           <div className="raIds">
-            {profiles.map(([name, value, url]) => (
-              <div key={name}>
-                <b>{name}</b>
-                {url ? (
-                  <a href={url} target="_blank" rel="noopener noreferrer">
-                    {value}
-                    <ArrowUpRight />
-                  </a>
-                ) : (
-                  <span>{value}</span>
-                )}
-              </div>
-            ))}
+            {profiles.map(([name, value, url]) => {
+              const logo = profileLogos[name];
+              return (
+                <div key={name}>
+                  {logo && (
+                    <div className="raIdBrand">
+                      <Image
+                        className="raIdLogo"
+                        src={logo.src}
+                        width={logo.width}
+                        height={logo.height}
+                        alt=""
+                        unoptimized
+                      />
+                    </div>
+                  )}
+                  <b>{name}</b>
+                  {url ? (
+                    <a href={url} target="_blank" rel="noopener noreferrer">
+                      {value}
+                      <ArrowUpRight />
+                    </a>
+                  ) : (
+                    <span>{value}</span>
+                  )}
+                </div>
+              );
+            })}
           </div>
           <p>
             {t(
-              "SINTA ditampilkan sebagai nomor. Klaim OpenAlex dan konfirmasi Scopus Author ID masih menunggu.",
-              "SINTA is shown as a number. OpenAlex claim and Scopus Author ID confirmation are pending.",
+              "SINTA ditampilkan sebagai nomor. Scopus Author ID telah dikonfirmasi oleh Elsevier dan satu publikasi Scopus tersinkronisasi ke SINTA per 1 Januari 2027. Klaim OpenAlex masih menunggu.",
+              "SINTA is shown as a number. Elsevier has confirmed the Scopus Author ID, and one Scopus publication was synchronized with SINTA as of 1 January 2027. The OpenAlex claim is still pending.",
             )}
           </p>
         </section>
