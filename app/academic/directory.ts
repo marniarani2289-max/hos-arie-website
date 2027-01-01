@@ -14,6 +14,11 @@ export function directory(id: boolean) {
     ],
     ["ORCID", "0009-0000-3075-4733", "https://orcid.org/0009-0000-3075-4733"],
     [
+      "Scopus Author ID",
+      "61112414300",
+      "https://www.scopus.com/authid/detail.uri?authorId=61112414300",
+    ],
+    [
       "Web of Science",
       "RWG-4159-2026",
       "https://www.webofscience.com/wos/author/record/RWG-4159-2026",
