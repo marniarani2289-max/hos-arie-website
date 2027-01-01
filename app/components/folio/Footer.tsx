@@ -1,3 +1,4 @@
+import AcademicProfiles from "../layout/AcademicProfiles";
 import Icon from "./Icon";
 import "./folio.css";
 export default function Footer({ id }: { id: boolean }) {
@@ -23,6 +24,7 @@ export default function Footer({ id }: { id: boolean }) {
             </a>
           </div>
         </div>
+        <AcademicProfiles id={id} />
         <nav
           aria-label={
             id ? "Profil dan media sosial" : "Profile and social links"
@@ -30,10 +32,6 @@ export default function Footer({ id }: { id: boolean }) {
         >
           {[
             [id ? "Profil" : "Profile", prefix + "/about"],
-            [
-              "Google Scholar",
-              "https://scholar.google.com/citations?user=teno_PYAAAAJ&hl=en",
-            ],
             ["YouTube", "https://www.youtube.com/@hukumpreneur"],
             ["Instagram", "https://www.instagram.com/hossibarani/"],
             ["Facebook", "https://www.facebook.com/hossibarani/"],

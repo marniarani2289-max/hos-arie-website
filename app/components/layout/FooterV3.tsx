@@ -1,10 +1,11 @@
 "use client";
 
+import AcademicProfiles from "./AcademicProfiles";
 import Footer from "../folio/Footer";
 import Link from "next/link";
 import { Allura } from "next/font/google";
 import { usePathname } from "next/navigation";
-import { ArrowUp, ArrowUpRight, GraduationCap } from "lucide-react";
+import { ArrowUp, ArrowUpRight } from "lucide-react";
 import styles from "./FooterV3.module.css";
 
 const handwriting = Allura({ weight: "400", subsets: ["latin"], display: "swap", preload: false });
@@ -37,7 +38,6 @@ function Facebook() {
 }
 
 const socialLinks = [
-  { name: "Google Scholar", href: "https://scholar.google.com/citations?user=teno_PYAAAAJ&hl=en", icon: GraduationCap },
   { name: "YouTube", href: "https://www.youtube.com/@hukumpreneur", icon: YouTube },
   { name: "Instagram", href: "https://www.instagram.com/hossibarani/", icon: Instagram },
   { name: "Facebook", href: "https://www.facebook.com/hossibarani/", icon: Facebook },
@@ -156,6 +156,7 @@ export default function FooterV3({ groups, owner = "Dr. Hos Arie Sibarani", noti
             </nav>
           ))}
         </div>
+        <AcademicProfiles id={id} />
         {notice && <p className={styles.notice}>{notice}</p>}
         <div className={styles.base}>
           <p>© {new Date().getFullYear()} {owner}</p>

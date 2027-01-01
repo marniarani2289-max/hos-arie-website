@@ -1,0 +1,47 @@
+.profiles {
+  border-top: 1px solid var(--edge, #456074);
+  padding: 1.5rem 0;
+  text-align: left;
+}
+.profiles .title {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--gold, #e7bd71);
+  font: 600 .8rem/1.5 var(--font-inter), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+.profiles ul {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.profiles li { margin: 0; padding: 0; min-width: 0; }
+.profiles li a, .profiles li > span {
+  display: block;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.profiles li b {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  font: 600 .94rem/1.5 var(--font-inter), sans-serif;
+}
+.profiles .value {
+  display: block;
+  margin-top: .2rem;
+  color: #c6d4e1;
+  font: 400 .82rem/1.5 var(--font-inter), sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.profiles li a:is(:hover, :focus-visible) b { color: var(--gold, #e7bd71); }
+.profiles li a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 76rem) { .profiles ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .profiles ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 23rem) { .profiles ul { grid-template-columns: 1fr; } }
