@@ -21,6 +21,7 @@ function alternateLinkHeader(enPath: string, idPath: string) {
 const nextConfig: NextConfig = {
   async rewrites() {
     return { beforeFiles: [
+      { source: "/materials/perjanjian-london-1824/unduh", destination: "/materials/perjanjian-london-1824-rahrn.pdf" },
       { source: "/materials/tuhfat-al-nafis/unduh", destination: "/materials/tuhfat-al-nafis/presentasi.pdf" },
       { source: "/dkpp", destination: "/dkpp/index.html" },
       { source: "/coaching-mentoring", destination: "/coaching-mentoring/index.html" },
@@ -47,6 +48,13 @@ const nextConfig: NextConfig = {
 
     return [
       ...bilingualHeaders,
+      {
+        source: "/materials/perjanjian-london-1824/unduh",
+        headers: [
+          { key: "Content-Type", value: "application/pdf" },
+          { key: "Content-Disposition", value: 'attachment; filename="Perjanjian_London_1824_RAHRN.pdf"' },
+        ],
+      },
       {
         source: "/materials/tuhfat-al-nafis/unduh",
         headers: [

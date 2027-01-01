@@ -295,6 +295,18 @@ export default function RajaAliHajiInstitutePage() {
             <iframe src="/materials/warisan-intelektual-raja-ali-haji.pdf#view=FitH" title="Pratinjau PDF Warisan Intelektual Raja Ali Haji" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
           </section>
 
+      <section id="perjanjian-london-1824" lang="id" aria-labelledby="london-title" className="mx-auto my-10 max-w-6xl scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
+        <p className="text-xs font-bold uppercase tracking-widest text-amber-800">Kajian sejarah Melayu · PDF · 16 halaman</p>
+        <h2 id="london-title" className="mt-2 text-2xl font-bold leading-tight text-slate-950 sm:text-3xl">Perjanjian London 1824</h2>
+        <p className="mt-2 text-lg text-slate-800">Bagaimana dua kekuatan kolonial membelah dunia Melayu</p>
+        <p className="mt-2 text-sm text-slate-600">Dr. Hos Arie Sibarani · Raja Ali Haji Research Network (RAHRN)</p>
+        <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+          <a href="/materials/perjanjian-london-1824/unduh" download="Perjanjian_London_1824_RAHRN.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><Download size={18} aria-hidden="true" /> Unduh PDF</a>
+          <a href="/materials/perjanjian-london-1824-rahrn.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4">Buka PDF di tab baru ↗</a>
+        </div>
+        <iframe src="/materials/perjanjian-london-1824-rahrn.pdf#view=FitH" title="Pratinjau PDF Perjanjian London 1824" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
+      </section>
+
       <section id="riset-audiovisual" className="mx-auto max-w-6xl px-6 py-8">
         <div className="rounded-2xl bg-slate-950 p-7 text-white">
           <h2 className="text-2xl font-bold">Riset audiovisual Melayu</h2>
