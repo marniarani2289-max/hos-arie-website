@@ -22,6 +22,7 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return { beforeFiles: [
       { source: "/materials/perjanjian-london-1824/unduh", destination: "/materials/perjanjian-london-1824-rahrn.pdf" },
+      { source: "/materials/antara-cogan-dan-traktat/unduh", destination: "/materials/antara-cogan-dan-traktat.pdf" },
       { source: "/materials/tuhfat-al-nafis/unduh", destination: "/materials/tuhfat-al-nafis/presentasi.pdf" },
       { source: "/dkpp", destination: "/dkpp/index.html" },
       { source: "/coaching-mentoring", destination: "/coaching-mentoring/index.html" },
@@ -53,6 +54,13 @@ const nextConfig: NextConfig = {
         headers: [
           { key: "Content-Type", value: "application/pdf" },
           { key: "Content-Disposition", value: 'attachment; filename="Perjanjian_London_1824_RAHRN.pdf"' },
+        ],
+      },
+      {
+        source: "/materials/antara-cogan-dan-traktat/unduh",
+        headers: [
+          { key: "Content-Type", value: "application/pdf" },
+          { key: "Content-Disposition", value: 'attachment; filename="Antara_Cogan_dan_Traktat.pdf"' },
         ],
       },
       {
