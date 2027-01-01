@@ -14,6 +14,8 @@ Standalone bilingual dashboard integrated into the existing academic catalogue. 
 ## Test
 `node --check public/research-intelligence/app.js`
 
+Run the browser-independent mocked smoke suite: `node tests/research-intelligence-smoke.cjs` (12 checks).
+
 Run the browser suite with Playwright and its installed Chromium (or set CHROMIUM_PATH to an installed compatible binary):
 `node tests/research-intelligence-e2e.mjs`
 

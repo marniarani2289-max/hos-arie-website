@@ -1,0 +1,28 @@
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+const script=fs.readFileSync("public/research-intelligence/app.js","utf8"), cat=JSON.parse(fs.readFileSync("public/research-intelligence/catalog.json","utf8")), els=new Map(), events={}, local=new Map();
+let oaFail=false, apiFail=false;
+const el=id=>{if(!els.has(id))els.set(id,{id,innerHTML:"",textContent:"",dataset:{},events:{},setAttribute(){},addEventListener(k,f){this.events[k]=f;},scrollIntoView(){}});return els.get(id)};
+const doc={getElementById:el,documentElement:{},querySelectorAll(){return[]},addEventListener(k,f){events[k]=f}};
+const response=(data,status=200)=>({ok:status===200,status,json:async()=>structuredClone(data)});
+const fetch=async url=>{if(url==="/api/research-intelligence")return response(cat,apiFail?503:200);if(url==="/research-intelligence/catalog.json")return response(cat);if(url.includes("api.openalex.org"))return oaFail?response({},429):response({meta:{count:1},results:[{id:"https://openalex.org/W123",doi:"https://doi.org/"+cat.papers[0].doi,cited_by_count:5}]});if(url.includes("query.bibliographic"))return response({message:{items:[{DOI:"10.1234/example",title:["Test <img onerror=alert(1)>"],author:[{given:"Test",family:"Author"}],issued:{"date-parts":[[2025]]},"container-title":["Test Journal"]}]}});return response({message:{DOI:decodeURIComponent(url.split("/works/")[1]),"is-referenced-by-count":3,title:["Test"]}})};
+const context={console,document:doc,location:{pathname:"/id/academic/intelligence",search:""},URL,URLSearchParams,AbortSignal,fetch,crypto:webcrypto,localStorage:{getItem:k=>local.get(k),setItem:(k,v)=>local.set(k,v)},FormData:class{constructor(f){this.data=f.data}get(k){return this.data[k]||""}},setTimeout:()=>0,clearTimeout:()=>{},structuredClone};
+const render=()=>el("screen").innerHTML;
+const nav=v=>events.click({target:{closest:()=>({dataset:{action:"navigate",value:v}})}});
+const act=(action,value)=>events.click({target:{closest:()=>({dataset:{action,value}})}});
+const submit=(id,data)=>events.submit({preventDefault(){},target:{id,data}});
+const tick=()=>new Promise(r=>setImmediate(r));
+(async()=>{
+vm.runInNewContext(script,context);await tick();
+assert.match(render(),/Crossref/);assert.match(el("notice").textContent,/Academic Catalogue/);console.log("PASS catalogue");
+for(const v of ["modules","identity","publications","discovery","library","network","projects","watch","evidence","sources"]){nav(v);assert.match(render(),/<h2>/)}console.log("PASS all 11 UI render functions");
+nav("identity");assert.match(render(),/A5034600883/);assert.match(render(),/61112414300/);console.log("PASS identity references");
+nav("publications");submit("paperFilter",{query:"mercatoria",sort:"year"});assert.match(render(),/Counterfeit Trademarks/);assert.equal((render().match(/class="paper"/g)||[]).length,1);act("save-paper",cat.papers.find(p=>p.title.includes("Counterfeit")).doi);nav("library");assert.match(render(),/Counterfeit Trademarks/);console.log("PASS filters and saved reading list");
+nav("discovery");submit("discoverForm",{query:"vicarious liability",mode:"topic"});await tick();assert.match(render(),/Test &lt;img/);assert.doesNotMatch(render(),/<img onerror/);console.log("PASS search and HTML escaping");
+act("save-paper","10.1234/example");nav("projects");submit("projectForm",{title:"VL research",note:"notes"});assert.match(render(),/VL research/);console.log("PASS agenda");
+nav("watch");submit("watchForm",{query:"Malay ethical constitutionalism"});assert.match(render(),/Malay ethical constitutionalism/);console.log("PASS watch");
+nav("evidence");submit("evidenceForm",{doi:cat.papers[0].doi,source:"OpenAlex",status:"verified",url:""});assert.match(el("toast").textContent,/URL bukti HTTPS/);submit("evidenceForm",{doi:cat.papers[0].doi,source:"OpenAlex",status:"verified",url:"https://openalex.org/W123"});assert.match(render(),/Bukti ditemukan/);console.log("PASS evidence validation");
+await el("refresh").events.click();nav("overview");assert.match(render(),/<strong>21<\/strong>/);assert.match(render(),/<strong>3<\/strong>/);assert.match(render(),/<strong>1<\/strong>/);let state=JSON.parse(local.get("rahrn-intelligence-v1"));assert.equal(state.saved.length,2);assert.equal(state.projects.length,1);assert.equal(state.watch.length,1);assert.equal(state.evidence.length,1);console.log("PASS mock counts, matching, persistence");
+oaFail=true;await el("refresh").events.click();state=JSON.parse(local.get("rahrn-intelligence-v1"));assert.equal(state.oaAttempt.status,"error");assert.equal(Object.keys(state.oa.rows).length,1);console.log("PASS rate-limited OpenAlex retains prior evidence");
+el("lang").events.click();nav("identity");assert.match(render(),/Claim pending/);console.log("PASS English localization");
+apiFail=true;vm.runInNewContext(script,context);await tick();assert.match(el("notice").textContent,/Salinan katalog/);console.log("PASS dated fallback");
+})().catch(e=>{console.error(e);process.exitCode=1});

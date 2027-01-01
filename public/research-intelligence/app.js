@@ -124,7 +124,7 @@
     c.topics=c.topics.filter(t=>t&&Array.isArray(t.labels)&&t.labels.length===2&&t.labels.every(s=>typeof s==="string")&&Array.isArray(t.dois));
     return c;
   }
-  async function fetchJSON(url,ms=8500){const r=await fetch(url,{signal:AbortSignal.timeout(ms),referrerPolicy:"no-referrer",credentials:"omit"});if(!r.ok)throw Object.assign(Error("HTTP "+r.status),{status:r.status});return r.json();}
+  async function fetchJSON(url,ms=8500){const r=await fetch(url,{signal:AbortSignal.timeout(ms),referrerPolicy:"no-referrer",credentials:url.startsWith("/")?"same-origin":"omit"});if(!r.ok)throw Object.assign(Error("HTTP "+r.status),{status:r.status});return r.json();}
   async function load(){
     try{catalog=validateCatalogue(await fetchJSON("/api/research-intelligence",4500));catalogSource="RAHRN Academic Catalogue · API";}
     catch{try{catalog=validateCatalogue(await fetchJSON("/research-intelligence/catalog.json",4500));catalogSource=T("Salinan katalog · 2 Jan 2027","Catalogue snapshot · 2 Jan 2027");}catch{showNotice(T("Katalog belum dapat dimuat. Muat ulang halaman.","Catalogue unavailable. Reload the page."));$("screen").innerHTML=empty(T("Tidak ada data yang dapat ditampilkan.","No data available."));return;}}
