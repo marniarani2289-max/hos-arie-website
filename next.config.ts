@@ -21,6 +21,8 @@ function alternateLinkHeader(enPath: string, idPath: string) {
 const nextConfig: NextConfig = {
   async rewrites() {
     return { beforeFiles: [
+      { source: "/academic/intelligence", destination: "/research-intelligence/index.html" },
+      { source: "/id/academic/intelligence", destination: "/research-intelligence/index.html" },
       { source: "/materials/perjanjian-london-1824/unduh", destination: "/materials/perjanjian-london-1824-rahrn.pdf" },
       { source: "/materials/antara-cogan-dan-traktat/unduh", destination: "/materials/antara-cogan-dan-traktat.pdf" },
       { source: "/materials/tuhfat-al-nafis/unduh", destination: "/materials/tuhfat-al-nafis/presentasi.pdf" },
@@ -96,3 +98,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+

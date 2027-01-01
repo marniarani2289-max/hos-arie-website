@@ -239,6 +239,9 @@ export default function Dashboard({ id }: { id: boolean }) {
             {t("Kepulauan Riau", "Riau Islands")}
           </p>
           <div className="raActions">
+            <a href={id ? "/id/academic/intelligence" : "/academic/intelligence"}>
+              {t("Pusat Intelijen Riset RAHRN", "RAHRN Research Intelligence Center")} →
+            </a>
             <a href="#knowledge">{t("Jelajahi Knowledge Graph", "Explore Knowledge Graph")} →</a>
             <button className="primary" onClick={() => window.print()}>
               <Printer />
@@ -872,3 +875,4 @@ export default function Dashboard({ id }: { id: boolean }) {
     </div>
   );
 }
+
