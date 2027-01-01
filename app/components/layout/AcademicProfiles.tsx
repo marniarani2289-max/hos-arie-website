@@ -1,20 +1,13 @@
+import { directory } from "../../academic/directory";
 import { ArrowUpRight } from "lucide-react";
 import styles from "./AcademicProfiles.module.css";
 
 export default function AcademicProfiles({ id }: { id: boolean }) {
   const title = id ? "Profil akademik" : "Academic profiles";
-  const profiles = [
-    ["GARUDA", "10935998", "https://garuda.kemdiktisaintek.go.id/author/view/10935998"],
-    ["SINTA", "7033817", ""],
-    ["Google Scholar", "teno_PYAAAAJ", "https://scholar.google.com/citations?user=teno_PYAAAAJ&hl=" + (id ? "id" : "en")],
-    ["ORCID", "0009-0000-3075-4733", "https://orcid.org/0009-0000-3075-4733"],
-    ["Web of Science", "RWG-4159-2026", "https://www.webofscience.com/wos/author/record/RWG-4159-2026"],
-    ["OpenAlex", "A5034600883", "https://openalex.org/authors/A5034600883"],
-  ];
-
+  const profiles = directory(id);
   return (
     <section className={styles.profiles} aria-label={title}>
-      <strong className={styles.title}>{title}</strong>
+      <strong className={styles.title}>{title} · <a href={id ? "/id/academic" : "/academic"} style={{textDecoration:"underline",textUnderlineOffset:"4px"}}>{id ? "Buka dasbor" : "Open dashboard"} ↗</a></strong>
       <ul>
         {profiles.map(([name, value, url]) => {
           const label = (

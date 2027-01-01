@@ -4,6 +4,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.hossibarani.com";
   const core: Array<[string, number, MetadataRoute.Sitemap[number]["changeFrequency"]]> = [
     ["", 1, "weekly"],
+    ["/academic", 0.9, "weekly"],
+    ["/id/academic", 0.9, "weekly"],
     ["/dkpp", 0.85, "monthly"],
     ["/karier", 0.85, "monthly"],
     ["/portofolio-pendidikan", 0.85, "monthly"],
