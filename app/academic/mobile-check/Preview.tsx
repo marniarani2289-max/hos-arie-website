@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 const widths = [320, 360, 375, 390, 430, 768];
 export default function Preview() {
   const [id, setId] = useState(true),
@@ -7,6 +7,24 @@ export default function Preview() {
     [busy, setBusy] = useState(false),
     [ready, setReady] = useState(false);
   const ref = useRef<HTMLIFrameElement>(null);
+  useEffect(() => {
+    const frame = ref.current;
+    if (!frame) return;
+    function check() {
+      const doc = frame?.contentDocument;
+      if (!doc?.querySelector(".rah #works")) return;
+      // Overlay scrolling on touch screens does not reduce layout width.
+      doc.documentElement.style.setProperty(
+        "scrollbar-width",
+        "none",
+        "important",
+      );
+      setReady(true);
+    }
+    frame.addEventListener("load", check);
+    check();
+    return () => frame.removeEventListener("load", check);
+  }, [id]);
   async function run() {
     const el = ref.current;
     if (!el || busy) return;
@@ -23,6 +41,8 @@ export default function Preview() {
         for (const width of widths) {
           el.style.width = width + "px";
           await new Promise((r) => setTimeout(r, 220));
+          const gutter = width - doc.documentElement.clientWidth;
+          if (gutter > 0) el.style.width = width + gutter + "px";
           const view = doc.documentElement.clientWidth;
           const overflow = Array.from(
             doc.querySelectorAll<HTMLElement>(
@@ -97,7 +117,7 @@ export default function Preview() {
         <div style={{ overflowX: "auto", marginTop: 16 }}>
           <iframe
             key={String(id)}
-            onLoad={() => setReady(true)}
+
             ref={ref}
             title="RAHRN Dashboard"
             src={id ? "/id/academic" : "/academic"}
