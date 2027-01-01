@@ -571,3 +571,64 @@
     line-height: 2;
   }
 }
+
+/* Stage 3: scoped Knowledge Graph, evidence tools and academic CV. */
+.rah .kgGraph { margin-top:1.25rem; background:linear-gradient(180deg,#fff,#edf5f0); padding:clamp(1rem,3vw,2rem); }
+.rah .kgGraphNodes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;position:relative;}
+.rah .kgGraphNodes.kgFour {grid-template-columns:repeat(4,minmax(0,1fr));}
+.rah .kgGraphNodes button {flex-direction:column;align-items:flex-start;gap:.3rem;min-height:78px;text-align:left;overflow-wrap:anywhere;position:relative;}
+.rah .kgGraphNodes small {font-size:.78rem;font-weight:400;}
+.rah .kgConnector {height:28px;border-left:2px solid #8bb2aa;margin:0 auto;width:0;}
+.rah .kgPerson {width:min(420px,100%);margin:auto;text-align:center;background:#0a293b;color:#fff;padding:1.2rem;border-radius:12px;box-shadow:0 6px 18px #0a293b17;display:grid;gap:.4rem;}
+.rah .kgPerson span {font-size:.75rem;color:#ecdbad;text-transform:uppercase;letter-spacing:.09em;}
+.rah .kgPerson strong {font-size:1.2rem;}
+.rah .kgPerson small {color:#d0e5e3;}
+.rah .kgDetail {margin-top:1.35rem;border-top:1px solid var(--rule);padding-top:1rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem;}
+.rah .kgDetail h3,.rah .kgDetail p {margin:0 0 .3rem;}
+.rah .kgResult {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;border-top:1px solid var(--rule);padding:1rem 0;}
+.rah .kgResult h3 {margin:.4rem 0;}
+.rah .kgPill {display:inline-block;border-radius:5px;padding:.2rem .45rem;color:#096059;background:#e3f0eb;margin-right:.4rem;font-size:.74rem;font-weight:600;}
+.rah .kgMuted {color:#49616a;background:#eef2f3;}
+.rah .kgMetrics {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:1.15rem 0;}
+.rah .kgMetrics strong {display:block;font-size:1.6rem;color:var(--sea);margin-top:.35rem;font-variant-numeric:tabular-nums;}
+.rah .kgHistory {display:grid;gap:.7rem;margin:1.2rem 0;}
+.rah .kgHistory > div {display:grid;grid-template-columns:6.2rem 1fr 2.5rem;align-items:center;gap:.6rem;font-size:.78rem;}
+.rah .kgHistory b {text-align:right;font-variant-numeric:tabular-nums;}
+.rah .kgTrack {height:13px;background:#e5eeeb;border-radius:3px;overflow:hidden;}
+.rah .kgTrack span {height:100%;display:block;background:var(--sea);}
+.rah .kgPaperMetric {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:.8rem;border-top:1px solid var(--rule);padding:.7rem 0;}
+.rah .kgPaperMetric b {text-align:right;font-variant-numeric:tabular-nums;}
+.rah .kgPaperMetric small {display:block;font-size:.72rem;color:#58716e;}
+.rah .kgTopicList {display:grid;gap:.5rem;align-content:start;}
+.rah .kgTopicList button {justify-content:space-between;text-align:left;}
+.rah .kgTimeline > div {position:relative;display:grid;grid-template-columns:4.5rem 1fr;align-items:start;gap:.7rem;padding:1rem 0;border-top:1px solid var(--rule);}
+.rah .kgTimeline time {font-weight:700;color:var(--sea);}
+.rah .kgCard {display:flex;flex-direction:column;gap:.8rem;align-items:flex-start;}
+.rah .kgCard h3 {margin:0 0 .75rem;}
+.rah .kgQR {width:min(220px,100%);align-self:center;background:#fff;border:1px solid var(--rule);border-radius:8px;overflow:hidden;}
+.rah .kgQR canvas {width:100%!important;height:auto!important;display:block;}
+.rah #professorship progress {width:100%;height:12px;accent-color:var(--sea);margin:.5rem 0 1rem;}
+.rah .kgChecklist {display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,30%);gap:1rem;align-items:center;border-top:1px solid var(--rule);padding:.75rem 0;}
+.rah .kgChecklist select {width:100%;}
+@media (max-width:780px) {
+ .rah .kgGraphNodes,.rah .kgGraphNodes.kgFour,.rah .kgMetrics {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .rah .kgDetail,.rah .kgResult,.rah .kgChecklist {grid-template-columns:1fr;}
+ .rah .kgResult button {justify-self:start;}
+}
+@media (max-width:480px){
+ .rah .kgGraphNodes,.rah .kgGraphNodes.kgFour {grid-template-columns:1fr;gap:.45rem;}
+ .rah .kgGraphNodes button {min-height:58px;}
+ .rah .kgMetrics .raBox {padding:.8rem;}
+ .rah .kgHistory > div {grid-template-columns:5.3rem 1fr 2rem;gap:.3rem;}
+ .rah .kgCard .raActions {width:100%;}
+}
+@media (min-width:781px) {
+ .rah .kgGraphNodes:not(.kgFour) {padding-bottom:14px;}
+ .rah .kgGraphNodes.kgFour {padding-top:14px;}
+ .rah .kgGraphNodes:not(.kgFour)::after,.rah .kgFour::before {content:"";position:absolute;height:1.5px;background:#8bb2aa;left:16.67%;right:16.67%;}
+ .rah .kgGraphNodes:not(.kgFour)::after {bottom:0;}
+ .rah .kgGraphNodes.kgFour::before {top:0;left:12.5%;right:12.5%;}
+ .rah .kgGraphNodes button::after {content:"";position:absolute;height:14px;left:50%;border-left:1.5px solid #8bb2aa;}
+ .rah .kgGraphNodes:not(.kgFour) button::after {top:100%;}
+ .rah .kgFour button::after {bottom:100%;}
+}

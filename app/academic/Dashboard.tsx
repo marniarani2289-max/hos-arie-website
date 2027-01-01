@@ -1,6 +1,8 @@
 "use client";
 import { Monitor, Signals } from "./Monitor";
 import IndexLog from "./IndexLog";
+import KnowledgeStudio from "./KnowledgeStudio";
+import { timeline } from "./knowledge";
 import { useState, useEffect, useRef } from "react";
 import {
   ArrowUpRight,
@@ -203,6 +205,12 @@ export default function Dashboard({ id }: { id: boolean }) {
     [t("Publikasi", "Publications"), "works"],
     [t("Kolaborasi", "Collaborations"), "collab"],
     [t("Identitas", "Profiles"), "profiles"],
+    [t("Knowledge Graph", "Knowledge Graph"), "knowledge"],
+    [t("Penemuan DOI", "DOI discovery"), "discovery"],
+    [t("Dampak", "Impact"), "impact"],
+    [t("Kepakaran", "Expertise"), "expertise"],
+    [t("CV & QR", "CV & QR"), "academic-cv"],
+    [t("Guru Besar", "Professorship"), "professorship"],
     [t("Visibilitas AI", "AI visibility"), "visibility"],
   ];
   function toPapers() {
@@ -216,7 +224,7 @@ export default function Dashboard({ id }: { id: boolean }) {
           <div className="raLine">
             <span className="raTag">
               RAHRN · {t("DASBOR AKADEMIK", "RESEARCH DASHBOARD")}{" "}
-              <small>2.0</small>
+              <small>3.0</small>
             </span>
             <a
               href={id ? "/academic" : "/id/academic"}
@@ -231,6 +239,7 @@ export default function Dashboard({ id }: { id: boolean }) {
             {t("Kepulauan Riau", "Riau Islands")}
           </p>
           <div className="raActions">
+            <a href="#knowledge">{t("Jelajahi Knowledge Graph", "Explore Knowledge Graph")} →</a>
             <button className="primary" onClick={() => window.print()}>
               <Printer />
               {t("Cetak CV / PDF", "Print CV / PDF")}
@@ -243,6 +252,8 @@ export default function Dashboard({ id }: { id: boolean }) {
                     author,
                     university,
                     ...profiles.map(([a, b, c]) => a + " · " + b + " " + c),
+                    t("Pendidikan dan pengajaran", "Education and teaching"),
+                    ...timeline.map(([y, a, b]) => y + " · " + (id ? a : b)),
                     "",
                     t("Publikasi terpilih", "Selected publications"),
                     ...records.map(
@@ -662,6 +673,7 @@ export default function Dashboard({ id }: { id: boolean }) {
             )}
           </p>
         </section>
+        <KnowledgeStudio id={id} counts={counts} loading={loading} stamp={stamp} />
         <section id="visibility">
           <h2>
             <Radar />
@@ -847,6 +859,8 @@ export default function Dashboard({ id }: { id: boolean }) {
             {name} {value} ·{" "}
           </span>
         ))}
+        <h2>{t("Pendidikan dan pengajaran", "Education and teaching")}</h2>
+        {timeline.map(([y, a, b]) => <p key={y}>{y} · {id ? a : b}</p>)}
         <h2>{t("Publikasi terpilih", "Selected publications")}</h2>
         {records.map((p) => (
           <p key={p.doi}>
