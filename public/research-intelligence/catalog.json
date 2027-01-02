@@ -88,6 +88,11 @@
       "name": "OpenAlex",
       "identifier": "A5034600883",
       "url": "https://openalex.org/authors/A5034600883"
+    },
+    {
+      "name": "ResearchGate",
+      "identifier": "Hos-Sibarani",
+      "url": "https://www.researchgate.net/profile/Hos-Sibarani"
     }
   ],
   "topics": [

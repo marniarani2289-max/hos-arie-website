@@ -24,5 +24,6 @@ export function directory(id: boolean) {
       "https://www.webofscience.com/wos/author/record/RWG-4159-2026",
     ],
     ["OpenAlex", "A5034600883", "https://openalex.org/authors/A5034600883"],
+    ["ResearchGate", "Hos-Sibarani", "https://www.researchgate.net/profile/Hos-Sibarani"],
   ];
 }
