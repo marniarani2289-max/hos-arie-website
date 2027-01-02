@@ -242,6 +242,9 @@ export default function Dashboard({ id }: { id: boolean }) {
             <a href={id ? "/id/academic/intelligence" : "/academic/intelligence"}>
               {t("Pusat Intelijen Riset RAHRN", "RAHRN Research Intelligence Center")} →
             </a>
+            <a href={id ? "/id/academic/intelligence/autonomous" : "/academic/intelligence/autonomous"}>
+              {t("Autonomous Research 2.0", "Autonomous Research 2.0")} →
+            </a>
             <a href="#knowledge">{t("Jelajahi Knowledge Graph", "Explore Knowledge Graph")} →</a>
             <button className="primary" onClick={() => window.print()}>
               <Printer />
