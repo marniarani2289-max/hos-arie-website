@@ -111,6 +111,7 @@
     $("lang").textContent=lang==="id"?"EN":"ID";$("lang").setAttribute("aria-label",T("Switch to English","Ganti ke Bahasa Indonesia"));
     $("academicBack").href=lang==="id"?"/id/academic":"/academic";
     $("autonomousLink").href=(lang==="id"?"/id":"")+"/academic/intelligence/autonomous";
+    $("strategicLink").href=(lang==="id"?"/id":"")+"/academic/intelligence/strategic";
     $("navigation").innerHTML=nav.map(([v,n,id,en])=>'<button type="button" data-action="navigate" data-value="'+v+'" aria-current="'+(view===v)+'">'+esc(T(id,en))+'</button>').join("");
     $("refresh").disabled=loading||!catalog;$("refresh").textContent=loading?T("Memeriksa…","Checking…"):T("Perbarui indeks","Refresh indices");
     $("export").disabled=!catalog;

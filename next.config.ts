@@ -21,6 +21,8 @@ function alternateLinkHeader(enPath: string, idPath: string) {
 const nextConfig: NextConfig = {
   async rewrites() {
     return { beforeFiles: [
+      { source: "/academic/intelligence/strategic", destination: "/research-intelligence/strategic.html" },
+      { source: "/id/academic/intelligence/strategic", destination: "/research-intelligence/strategic.html" },
       { source: "/academic/intelligence/autonomous", destination: "/research-intelligence/autonomous.html" },
       { source: "/id/academic/intelligence/autonomous", destination: "/research-intelligence/autonomous.html" },
       { source: "/academic/intelligence", destination: "/research-intelligence/index.html" },
