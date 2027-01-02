@@ -19,3 +19,11 @@ if (createHash("sha256").update(video).digest("hex") !== "db7dbfe53a66c8db2c9aac
   throw new Error("Berkas video pembelajaran Raja Ali Haji tidak lengkap.");
 }
 writeFileSync("public/materials/raja-ali-haji-pembelajaran.mp4", video);
+
+const cogan = Buffer.concat(Array.from({ length: 8 }, (_, i) =>
+  readFileSync(`materials/antara-cogan-dan-traktat/part0${i}`)
+));
+if (createHash("sha256").update(cogan).digest("hex") !== "cce303659b8f1f04e918f471d344ed80e21670c6363df3727195daccefd8d5ee") {
+  throw new Error("Berkas PDF Antara Cogan dan Traktat tidak lengkap.");
+}
+writeFileSync("public/materials/antara-cogan-dan-traktat.pdf", cogan);

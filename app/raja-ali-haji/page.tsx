@@ -295,6 +295,32 @@ export default function RajaAliHajiInstitutePage() {
             <iframe src="/materials/warisan-intelektual-raja-ali-haji.pdf#view=FitH" title="Pratinjau PDF Warisan Intelektual Raja Ali Haji" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
           </section>
 
+      <section id="video-perjanjian-london-1824" lang="id" aria-labelledby="video-london-title" className="scroll-mt-24 border-b border-stone-200 bg-[#faf8f2] px-5 py-16 sm:px-6 md:py-20 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <Eyebrow>Video pembelajaran · Sejarah hukum Melayu</Eyebrow>
+          <h2 id="video-london-title" className="mt-5 max-w-4xl text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">Perjanjian London 1824</h2>
+          <p className="mt-4 text-xl leading-8 text-amber-900">Antara Cogan dan Traktat</p>
+          <p className="mt-3 font-semibold text-slate-700">Dr. Hos Arie Sibarani, S.H., M.H.</p>
+          <div className="mt-9 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-start">
+            <div>
+              <div className="aspect-video overflow-hidden rounded-2xl bg-slate-950 shadow-lg">
+                <iframe className="h-full w-full border-0" src="https://www.youtube-nocookie.com/embed/3G4Bgbw-Y0Q" title="Perjanjian London 1824 — video pembelajaran" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+              </div>
+              <a href="https://youtu.be/3G4Bgbw-Y0Q" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-amber-800 underline underline-offset-4">Tonton di YouTube <ArrowRight size={16} aria-hidden="true" /><span className="sr-only"> (tab baru)</span></a>
+            </div>
+            <aside className="rounded-2xl border border-amber-900/10 bg-white p-6 sm:p-8">
+              <p className="text-sm font-semibold text-amber-800">14 menit · Dialog dan subtitle bahasa Indonesia</p>
+              <h3 className="mt-4 text-2xl font-bold leading-snug text-slate-950">Benarkah Perjanjian London 1824 membelah dunia Melayu?</h3>
+              <p className="mt-4 leading-7 text-slate-700">Apa yang berubah bagi Kesultanan Johor-Riau setelah Inggris dan Belanda menandatangani traktat di London? Telusuri peran Engku Putri Raja Hamidah, misi diplomatik Raja Ahmad, dan jaringan ilmu Raja Ali Haji yang terus menghubungkan kedua sisi selat.</p>
+              <div className="mt-4 flex flex-wrap gap-x-5">
+                <a className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4" href="#perjanjian-london-1824">Baca kajian (PDF)</a>
+                <a className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4" href="#antara-cogan-dan-traktat">Lihat slide (PDF)</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
       <section id="perjanjian-london-1824" lang="id" aria-labelledby="london-title" className="mx-auto my-10 max-w-6xl scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
         <p className="text-xs font-bold uppercase tracking-widest text-amber-800">Kajian sejarah Melayu · PDF · 16 halaman</p>
         <h2 id="london-title" className="mt-2 text-2xl font-bold leading-tight text-slate-950 sm:text-3xl">Perjanjian London 1824</h2>
@@ -308,12 +334,12 @@ export default function RajaAliHajiInstitutePage() {
       </section>
 
       <section id="antara-cogan-dan-traktat" lang="id" aria-labelledby="cogan-title" className="mx-auto my-10 max-w-6xl scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
-        <p className="text-xs font-bold uppercase tracking-widest text-amber-800">Artikel hukum · PDF · 7 halaman</p>
+        <p className="text-xs font-bold uppercase tracking-widest text-amber-800">Presentasi hukum · PDF · 18 halaman</p>
         <h2 id="cogan-title" className="mt-2 text-2xl font-bold leading-tight text-slate-950 sm:text-3xl">Antara Cogan dan Traktat</h2>
-        <p className="mt-2 text-lg text-slate-800">Benturan Konstitusionalisme Adat Melayu dan Hukum Kolonial dalam Perjanjian London 1824</p>
-        <p className="mt-2 text-sm text-slate-600">Dr. Hos Arie Sibarani, S.H., M.H. · Universitas Maritim Raja Ali Haji</p>
+        <p className="mt-2 text-lg text-slate-800">Benturan Konstitusionalisme Adat Melayu dan Perjanjian London 1824</p>
+        <p className="mt-2 text-sm text-slate-600">Dr. Hos Arie Sibarani, S.H., M.H. · Raja Ali Haji Research Network (RAHRN)</p>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-          <a href="/materials/antara-cogan-dan-traktat/unduh" download="Antara_Cogan_dan_Traktat.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><Download size={18} aria-hidden="true" /> Unduh PDF artikel</a>
+          <a href="/materials/antara-cogan-dan-traktat/unduh" download="Antara_Cogan_dan_Traktat.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><Download size={18} aria-hidden="true" /> Unduh PDF</a>
           <a href="/materials/antara-cogan-dan-traktat.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4">Buka PDF di tab baru ↗</a>
         </div>
         <iframe src="/materials/antara-cogan-dan-traktat.pdf#view=FitH" title="Pratinjau PDF Antara Cogan dan Traktat" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
