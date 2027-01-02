@@ -15,7 +15,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
 vm.runInNewContext(script,context);await tick();
 assert.match(render(),/Crossref/);assert.match(el("notice").textContent,/Academic Catalogue/);console.log("PASS catalogue");
 for(const v of ["modules","identity","publications","discovery","library","network","projects","watch","evidence","sources"]){nav(v);assert.match(render(),/<h2>/)}console.log("PASS all 11 UI render functions");
-nav("identity");assert.match(render(),/A5034600883/);assert.match(render(),/61112414300/);console.log("PASS identity references");
+nav("identity");assert.match(render(),/A5034600883/);assert.match(render(),/61112414300/);assert.match(render(),/ResearchGate/);assert.match(render(),/https:\/\/www\.researchgate\.net\/profile\/Hos-Sibarani/);assert.match(render(),/researchgate\.svg/);assert.equal(cat.profiles.length,8);console.log("PASS identity references (including ResearchGate)");
 nav("publications");submit("paperFilter",{query:"mercatoria",sort:"year"});assert.match(render(),/Counterfeit Trademarks/);assert.equal((render().match(/class="paper"/g)||[]).length,1);act("save-paper",cat.papers.find(p=>p.title.includes("Counterfeit")).doi);nav("library");assert.match(render(),/Counterfeit Trademarks/);console.log("PASS filters and saved reading list");
 nav("discovery");submit("discoverForm",{query:"vicarious liability",mode:"topic"});await tick();assert.match(render(),/Test &lt;img/);assert.doesNotMatch(render(),/<img onerror/);console.log("PASS search and HTML escaping");
 act("save-paper","10.1234/example");nav("projects");submit("projectForm",{title:"VL research",note:"notes"});assert.match(render(),/VL research/);console.log("PASS agenda");

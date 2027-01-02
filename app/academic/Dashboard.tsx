@@ -51,6 +51,7 @@ const profileLogos: Record<string, { src: string; width: number; height: number 
   "Scopus Author ID": { src: "/images/academic-identities/scopus.webp", width: 324, height: 304 },
   "Web of Science": { src: "/images/academic-identities/web-of-science.webp", width: 406, height: 168 },
   "OpenAlex": { src: "/images/academic-identities/openalex.webp", width: 336, height: 104 },
+  "ResearchGate": { src: "/images/academic-identities/researchgate.svg", width: 84, height: 84 },
 };
 const memory = "rahrn-academic-v1";
 const engines = ["ChatGPT Search", "Perplexity", "Google AI", "Copilot"];
