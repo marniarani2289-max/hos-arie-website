@@ -25,5 +25,6 @@ export function directory(id: boolean) {
     ],
     ["OpenAlex", "A5034600883", "https://openalex.org/authors/A5034600883"],
     ["ResearchGate", "Hos-Sibarani", "https://www.researchgate.net/profile/Hos-Sibarani"],
+    ["Scholarly Index", "SI-3b7039ed2d85d2d6", "https://scholarlyindex.com/scholar/SI-3b7039ed2d85d2d6"],
   ];
 }
