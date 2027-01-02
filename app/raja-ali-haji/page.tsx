@@ -308,12 +308,12 @@ export default function RajaAliHajiInstitutePage() {
       </section>
 
       <section id="antara-cogan-dan-traktat" lang="id" aria-labelledby="cogan-title" className="mx-auto my-10 max-w-6xl scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 sm:p-7">
-        <p className="text-xs font-bold uppercase tracking-widest text-amber-800">Artikel hukum · PDF · 7 halaman</p>
+        <p className="text-xs font-bold uppercase tracking-widest text-amber-800">Presentasi hukum · PDF · 18 halaman</p>
         <h2 id="cogan-title" className="mt-2 text-2xl font-bold leading-tight text-slate-950 sm:text-3xl">Antara Cogan dan Traktat</h2>
-        <p className="mt-2 text-lg text-slate-800">Benturan Konstitusionalisme Adat Melayu dan Hukum Kolonial dalam Perjanjian London 1824</p>
-        <p className="mt-2 text-sm text-slate-600">Dr. Hos Arie Sibarani, S.H., M.H. · Universitas Maritim Raja Ali Haji</p>
+        <p className="mt-2 text-lg text-slate-800">Benturan Konstitusionalisme Adat Melayu dan Perjanjian London 1824</p>
+        <p className="mt-2 text-sm text-slate-600">Dr. Hos Arie Sibarani, S.H., M.H. · Raja Ali Haji Research Network (RAHRN)</p>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-          <a href="/materials/antara-cogan-dan-traktat/unduh" download="Antara_Cogan_dan_Traktat.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><Download size={18} aria-hidden="true" /> Unduh PDF artikel</a>
+          <a href="/materials/antara-cogan-dan-traktat/unduh" download="Antara_Cogan_dan_Traktat.pdf" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white hover:bg-amber-800"><Download size={18} aria-hidden="true" /> Unduh PDF</a>
           <a href="/materials/antara-cogan-dan-traktat.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-amber-800 underline underline-offset-4">Buka PDF di tab baru ↗</a>
         </div>
         <iframe src="/materials/antara-cogan-dan-traktat.pdf#view=FitH" title="Pratinjau PDF Antara Cogan dan Traktat" loading="lazy" className="mt-5 h-[65vh] min-h-80 w-full rounded-lg border border-stone-200" />
