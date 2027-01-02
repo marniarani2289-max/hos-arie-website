@@ -52,6 +52,7 @@ const profileLogos: Record<string, { src: string; width: number; height: number 
   "Web of Science": { src: "/images/academic-identities/web-of-science.webp", width: 406, height: 168 },
   "OpenAlex": { src: "/images/academic-identities/openalex.webp", width: 336, height: 104 },
   "ResearchGate": { src: "/images/academic-identities/researchgate.svg", width: 84, height: 84 },
+  "Scholarly Index": { src: "/images/academic-identities/scholarly-index.svg", width: 84, height: 84 },
 };
 const memory = "rahrn-academic-v1";
 const engines = ["ChatGPT Search", "Perplexity", "Google AI", "Copilot"];
@@ -678,8 +679,8 @@ export default function Dashboard({ id }: { id: boolean }) {
           </div>
           <p>
             {t(
-              "SINTA ditampilkan sebagai nomor. Scopus Author ID telah dikonfirmasi oleh Elsevier dan satu publikasi Scopus tersinkronisasi ke SINTA per 1 Januari 2027. Klaim OpenAlex masih menunggu.",
-              "SINTA is shown as a number. Elsevier has confirmed the Scopus Author ID, and one Scopus publication was synchronized with SINTA as of 1 January 2027. The OpenAlex claim is still pending.",
+              "SINTA ditampilkan sebagai nomor. Scopus Author ID telah dikonfirmasi oleh Elsevier dan satu publikasi Scopus tersinkronisasi ke SINTA per 1 Januari 2027. Klaim OpenAlex masih menunggu. Klaim Scholarly Index melalui ORCID dan koreksi afiliasi UMRAH telah diajukan pada 2 Januari 2027; menunggu peninjauan editorial. Sertifikat belum tersedia.",
+              "SINTA is shown as a number. Elsevier has confirmed the Scopus Author ID, and one Scopus publication was synchronized with SINTA as of 1 January 2027. The OpenAlex claim is still pending. The Scholarly Index ORCID claim and UMRAH affiliation correction were submitted on 2 January 2027; editorial review is pending. The certificate is not yet available.",
             )}
           </p>
         </section>
